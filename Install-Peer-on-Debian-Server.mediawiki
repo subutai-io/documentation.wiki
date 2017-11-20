@@ -274,4 +274,54 @@ CONTAINER
 
 We can now create a new container based on the imported template.
 
- subutai clone ubuntu16 container1
+<pre>
+triton418:~# subutai clone ubuntu16 container1                                                                                                                                                                       
+INFO[2017-11-20 05:53:34] container1 started                                                                                                                                                                         
+INFO[2017-11-20 05:53:34] container1 with ID 3833098B4A64E700B8BF7B0EE9EDE186F945FD7B successfully cloned
+</pre>
+
+The clone command will create a container based on a template and start that container.  Having container1 running, we can now attach to the console of that container:
+
+<pre>
+triton418:~# subutai attach container1
+root@container1:/# ls                                                                                                                                                                                                
+bin  boot  dev  etc  home  lib  lib64  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  var                                                                                                               
+</pre>
+
+For scripting purposes, the attach command also support inline commands:
+
+<pre>
+triton418:~# subutai attach container1 ls -l                                                                                                                                                                         
+total 0                                                                                                                                                                                                              
+drwxr-xr-x   1 root   root    1658 Apr 29  2016 bin                                                                                                                                                                  
+drwxr-xr-x   1 root   root       0 Apr 12  2016 boot                                                                                                                                                                 
+drwxr-xr-x   6 root   root     400 Nov 20 05:53 dev                                                                                                                                                                  
+drwxr-xr-x   1 root   root    2258 Nov 20 05:53 etc                                                                                                                                                                  
+drwxr-xr-x   1 root   root      12 Nov 17 05:12 home                                                                                                                                                                 
+drwxr-xr-x   1 root   root     212 Apr 29  2016 lib                                                                                                                                                                  
+drwxr-xr-x   1 root   root      40 Apr 29  2016 lib64                                                                                                                                                                
+drwxr-xr-x   1 root   root       0 Apr 29  2016 media                                                                                                                                                                
+drwxr-xr-x   1 root   root       0 Apr 29  2016 mnt                                                                                                                                                                  
+drwxr-xr-x   1 root   root       0 Dec 16  2014 opt                                                                                                                                                                  
+dr-xr-xr-x 215 nobody nogroup    0 Nov 20 05:53 proc                                                                                                                                                                 
+drwx------   1 root   root      56 Nov 20 05:54 root                                                                                                                                                                 
+drwxr-xr-x  12 root   root     400 Nov 20 05:53 run                                                                                                                                                                  
+drwxr-xr-x   1 root   root    1764 Apr 29  2016 sbin                                                                                                                                                                 
+drwxr-xr-x   1 root   root       0 Apr 29  2016 srv                                                                                                                                                                  
+dr-xr-xr-x  13 nobody nogroup    0 Nov 20 05:53 sys                                                                                                                                                                  
+drwxrwxrwt   1 root   root      94 Nov 20 05:53 tmp                                                                                                                                                                  
+drwxr-xr-x   1 root   root      70 Apr 29  2016 usr                                                                                                                                                                  
+drwxr-xr-x   1 root   root      90 Nov 17 05:12 var
+</pre>
+
+We can destroy the running container using the destroy command:
+
+<pre>
+triton418:~# subutai destroy container1                                                                                                                                                                              
+INFO[2017-11-20 05:56:40] container1 is destroyed
+</pre>
+
+== Creating a Peer ==
+
+What we have done so far is setting up a Resource Host which can manage and run subutai containers.  In order to turn that RH into a proper peer, we need to install the management template:
+
