@@ -1,8 +1,3 @@
-{{Document
-|Status=Draft
-}}
-[[Category:Peer]][[Category:RH]][[Category:Debian]]
-
 == Introduction == 
 
 This page describes how to install a Subutai peer on a freshly installed Debian Stretch (stable at the time of writing) server.
