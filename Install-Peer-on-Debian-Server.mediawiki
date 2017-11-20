@@ -1,0 +1,225 @@
+{{Document
+|Status=Draft
+}}
+[[Category:Peer]][[Category:RH]][[Category:Debian]]
+
+== Introduction == 
+
+This page describes how to install a Subutai peer on a freshly installed Debian Stretch (stable at the time of writing) server.
+
+== Prerequisites ==
+
+* Debian Stretch 
+::Make sure the server is running Debian Stretch.  Check the file /etc/apt/sources.list.  It should look something like:
+<pre>
+# main sources
+
+deb http://debian.intergenia.de/debian/ stretch main contrib non-free
+deb-src http://debian.intergenia.de/debian/ stretch main contrib non-free
+
+deb http://debian.intergenia.de/debian stretch-updates main
+deb-src http://debian.intergenia.de/debian stretch-updates main
+</pre>
+
+* Spare "block" device for container storage
+::In this example /dev/sdb is a 1.5 TB disk with one partition which we will use for this purpose.
+
+== Install snap ==
+
+ apt-get install snapd
+
+Expected output:
+
+<pre>
+triton418:~# apt-get install snapd
+Reading package lists... Done                                                                                                                                                                                        
+Building dependency tree                                                                                                                                                                                             
+Reading state information... Done                                                                                                                                                                                    
+The following NEW packages will be installed:                                                                                                                                                                        
+  snapd                                                                                                                                                                                                              
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.                                                                                                                                                       
+Need to get 0 B/5,380 kB of archives.                                                                                                                                                                                
+After this operation, 30.0 MB of additional disk space will be used.                                                                                                                                                 
+Selecting previously unselected package snapd.                                                                                                                                                                       
+(Reading database ... 30083 files and directories currently installed.)                                                                                                                                              
+Preparing to unpack .../snapd_2.21-2+b1_amd64.deb ...                                                                                                                                                                
+Unpacking snapd (2.21-2+b1) ...                                                                                                                                                                                      
+Setting up snapd (2.21-2+b1) ...                                                                                                                                                                                     
+Created symlink /etc/systemd/system/multi-user.target.wants/snapd.autoimport.service → /lib/systemd/system/snapd.autoimport.service.                                                                                 
+Created symlink /etc/systemd/system/timers.target.wants/snapd.refresh.timer → /lib/systemd/system/snapd.refresh.timer.                                                                                               
+Created symlink /etc/systemd/system/sockets.target.wants/snapd.socket → /lib/systemd/system/snapd.socket.                                                                                                            
+Created symlink /etc/systemd/system/multi-user.target.wants/snapd.service → /lib/systemd/system/snapd.service.                                                                                                       
+Processing triggers for man-db (2.7.6.1-2) ...
+</pre>
+
+Quick verify that snapd is indeed installed and running: 
+
+<pre>
+triton418:~# snap list                                                                                                                                                                                               
+No snaps are installed yet. Try "snap install hello-world".
+</pre>
+
+== Install subutai snap package from Ubuntu store ==
+
+<pre>
+triton418:~# snap install subutai --beta --devmode
+2017-11-16T10:18:33Z INFO snap "core" has bad plugs or slots: core-support-plug (unknown interface)
+subutai (beta) 6.1.6 from 'ssf' installed
+triton418:~# snap list
+Name     Version    Rev   Developer  Notes
+core     16-2.29.3  3440  canonical  core
+subutai  6.1.6      51    ssf        devmode
+</pre>
+
+The parameters `--beta --devmode` flags are used because the snap is currently running out of default security rules.
+
+The Github [https://github.com/subutai-io/snap/issues/3 issue] will fix the need to run in devmode.
+
+Snap uses systemd for running services.  These can be listed by:
+
+<pre>
+triton418:~# systemctl -a | grep subutai
+  run-snapd-ns-subutai.mnt.mount                                                            loaded    active   mounted   /run/snapd/ns/subutai.mnt                                                                   
+  snap-subutai-51.mount                                                                     loaded    active   mounted   Mount unit for subutai                                                                      
+  snap.subutai.agent-service.service                                                        loaded    active   running   Service for snap application subutai.agent-service                                          
+  snap.subutai.cgmanager-service.service                                                    loaded    active   running   Service for snap application subutai.cgmanager-service                                      
+  snap.subutai.dhcp-service.service                                                         loaded    active   running   Service for snap application subutai.dhcp-service                                           
+  snap.subutai.dns-service.service                                                          loaded    active   running   Service for snap application subutai.dns-service                                            
+  snap.subutai.net-post-conf.service                                                        loaded    inactive dead      Service for snap application subutai.net-post-conf                                          
+  snap.subutai.nginx-service.service                                                        loaded    active   running   Service for snap application subutai.nginx-service                                          
+  snap.subutai.ovs-init-db-service.service                                                  loaded    active   running   Service for snap application subutai.ovs-init-db-service                                    
+  snap.subutai.ovs-init-switch-service.service                                              loaded    active   running   Service for snap application subutai.ovs-init-switch-service                                
+  snap.subutai.p2p-service.service                                                          loaded    active   running   Service for snap application subutai.p2p-service                                            
+  snap.subutai.rngd-service.service                                                         loaded    active   running   Service for snap application subutai.rngd-service                                           
+  snap.subutai.roaming-service.service                                                      loaded    inactive dead      Service for snap application subutai.roaming-service
+</pre>
+
+All subutai related snaps are having names prefixed "snap.subutai".
+
+In the above list, two services are listed as inactive. The roaming service is running for network migration for edge installation in virtual box. so on physical host or cloud it's not required.  The other, net-post-conf, is one shot service that is used mostly for the autobuild.sh script for starting [[RH]] on [[VirtualBox]].
+
+The other services are:
+
+Agent - is a subutai Agent service that interact with management console and executes commands from it (details [https://github.com/subutai-io/agent/wiki/Subutai-Agent-Workflow here]).
+
+cgmanager is a special tool for manipulating cgroup ([https://linuxcontainers.org/cgmanager/introduction/]).  It is used for moving containers out of agent. To keep them running when agent restarted or dead.
+
+DHCP and DHS services serves only containers on this RH. Network in the container could be static or be set by DHCP server.
+
+Nginx is used as a reverse proxy for accessing containers by HTTP/HTTPS or TCP/UDP ports.
+
+2 OVS services is required by OpenvSwitch that is used for connecting and isolating network layer of container environments.
+
+The p2p service is required for creating tunnels between peers to connect environments https://github.com/subutai-io/p2p 
+
+And finally rngd https://github.com/cernekee/rng-tools is used to speed up GPG-keys generation for agent and containers.
+
+== Create BTRFS Volume ==
+
+On this particular server, there is an entire disk available for extra storage (/dev/sdb). 
+
+<pre>
+triton418:~# /snap/subutai/current/bin/btrfsinit /dev/sdb1 -f
+umount: /dev/sdb1: not mounted
+btrfs-progs v4.10.1-10-gb2cf43e
+See http://btrfs.wiki.kernel.org for more information.
+
+Label:              (null)
+UUID:               ea2f1d1c-1d61-4e32-9a47-fd7ed82c42d7
+Node size:          16384
+Sector size:        4096
+Filesystem size:    1.82TiB
+Block group profiles:
+  Data:             single            8.00MiB
+  Metadata:         DUP               1.00GiB
+  System:           DUP               8.00MiB
+SSD detected:       no
+Incompat features:  extref, skinny-metadata
+Number of devices:  1
+Devices:
+   ID        SIZE  PATH
+    1     1.82TiB  /dev/sdb1
+
+Created symlink /etc/systemd/system/multi-user.target.wants/var-snap-subutai-common-lxc.mount → /etc/systemd/system/var-snap-subutai-common-lxc.mount.
+triton418:~# df
+Filesystem      1K-blocks    Used  Available Use% Mounted on
+udev             16399408       0   16399408   0% /dev
+tmpfs             3288700  184040    3104660   6% /run
+/dev/sda4      1913434900 1339256 1814828652   1% /
+tmpfs            16443480       0   16443480   0% /dev/shm
+tmpfs                5120       0       5120   0% /run/lock
+tmpfs            16443480       0   16443480   0% /sys/fs/cgroup
+/dev/sda2          483946   36146     422815   8% /boot
+/dev/loop0          85760   85760          0 100% /snap/core/3440
+/dev/loop1          20992   20992          0 100% /snap/subutai/51
+/dev/sdb1      1953514548   16928 1951399680   1% /var/snap/subutai/common/lxc
+</pre>
+ 
+The script will also create a unit file for systemd so that this will be mounted on every reboot.
+
+<pre>
+triton418:~# systemctl -a | grep subutai
+  run-snapd-ns-subutai.mnt.mount                                                            loaded    active   mounted   /run/snapd/ns/subutai.mnt                                                                   
+  snap-subutai-51.mount                                                                     loaded    active   mounted   Mount unit for subutai                                                                      
+  var-snap-subutai-common-lxc.mount                                                         loaded    active   mounted   BTRFS mount                                                                                 
+  snap.subutai.agent-service.service                                                        loaded    active   running   Service for snap application subutai.agent-service                                          
+  snap.subutai.cgmanager-service.service                                                    loaded    active   running   Service for snap application subutai.cgmanager-service                                      
+  snap.subutai.dhcp-service.service                                                         loaded    active   running   Service for snap application subutai.dhcp-service                                           
+  snap.subutai.dns-service.service                                                          loaded    active   running   Service for snap application subutai.dns-service                                            
+  snap.subutai.net-post-conf.service                                                        loaded    inactive dead      Service for snap application subutai.net-post-conf                                          
+  snap.subutai.nginx-service.service                                                        loaded    active   running   Service for snap application subutai.nginx-service                                          
+  snap.subutai.ovs-init-db-service.service                                                  loaded    active   running   Service for snap application subutai.ovs-init-db-service                                    
+  snap.subutai.ovs-init-switch-service.service                                              loaded    active   running   Service for snap application subutai.ovs-init-switch-service                                
+  snap.subutai.p2p-service.service                                                          loaded    active   running   Service for snap application subutai.p2p-service                                            
+  snap.subutai.rngd-service.service                                                         loaded    active   running   Service for snap application subutai.rngd-service                                           
+  snap.subutai.roaming-service.service                                                      loaded    inactive dead      Service for snap application subutai.roaming-service
+</pre>
+
+We can now experimentally try to import a Subutai template:
+
+<pre>
+triton418:~# subutai import ubuntu16                                                                                                                                                                                 
+INFO[2017-11-17 05:12:24] Importing ubuntu16                                                                                                                                                                         
+INFO[2017-11-17 05:12:24] Version: 4.0.0                                                                                                                                                                             
+INFO[2017-11-17 05:12:24] Template's owner signature verified                                                                                                                                                        
+INFO[2017-11-17 05:12:24] Downloading ubuntu16                                                                                                                                                                       
+ 73.09 MiB / 73.09 MiB [=================================================================================================================================================================================] 100.00% 6s
+INFO[2017-11-17 05:12:31] File integrity verified                                                                                                                                                                    
+INFO[2017-11-17 05:12:31] Unpacking template ubuntu16                                                                                                                                                                
+INFO[2017-11-17 05:12:33] Installing template ubuntu16
+</pre>
+
+And list the templates and containers with the subutai list command:
+
+<pre>
+triton418:~# subutai list                                                                                                                                                                                            
+CONT/TEMP                                                                                                                                                                                                            
+---------                                                                                                                                                                                                            
+ubuntu16                                                                                                                                                                                                             
+triton418:~# subutai list --help                                                                                                                                                                                     
+NAME:                                                                                                                                                                                                                
+   subutai list - list Subutai container                                                                                                                                                                             
+                                                                                                                                                                                                                     
+USAGE:                                                                                                                                                                                                               
+   subutai list [command options] [arguments...]                                                                                                                                                                     
+                                                                                                                                                                                                                     
+OPTIONS:                                                                                                                                                                                                             
+   --container, -c  containers only                                                                                                                                                                                  
+   --template, -t   templates only                                                                                                                                                                                   
+   --info, -i       detailed container info                                                                                                                                                                          
+   --ancestor, -a   with ancestors                                                                                                                                                                                   
+   --parent, -p     with parent                                                                                                                                                                                      
+                                                                                                                                                                                                                     
+triton418:~# subutai list
+CONT/TEMP
+---------
+ubuntu16
+triton418:~# subutai list -t
+TEMPLATE
+--------
+ubuntu16
+triton418:~# subutai list -c
+CONTAINER
+</pre>
+
+We can now create a new container based on the imported template.
