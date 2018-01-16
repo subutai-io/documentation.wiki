@@ -72,10 +72,36 @@ To get to the ultimate vision we need to:
   * script must generate these materials so project wiki docs look organized in GitHub
   * script must use conventions (tags) to add Markdown pages to the RTD TOC tree
 
- 
+Research Notes
+--------------
 
+Looking around for things that can help us.
 
+* [Chrome Plugin to Export Google Docs as Markdown](https://goo.gl/ib59Q5) Not useful for this project perhaps because it is just a Chrome Plugin 
+* [gdocs2md](https://github.com/mangini/gdocs2md) This is useful, and it's a Google Docs script. Need to check if it works and play with it.
+* []()
+* []()
+* []()
+* []()
 
+Conventions
+===========
+
+We talked about using some conventions to enable the automated inclusion of documents into the RTD TOC Tree using scripts. We discuss these here in this section.
+
+Google Docs
+-----------
+
+The best thing to do is setup a shared folder in Google Drive as the root of the hierarchy of documents. We will use the folder hierarchy to present cues on how to build the TOC. The folder structure should match the documentation TOC defined. This is a start.
+
+Need to figure out how document tags will play a role here if at all.
+
+GitHub Wiki
+-----------
+
+Things are already deep down in the TOC since project Wiki folders are deep down. I think we simply need to organize things with tags or a directory structure for FAQs, HOWTOs, User and Developer Guides.
+
+TODO add this stuff!
 
 
 
