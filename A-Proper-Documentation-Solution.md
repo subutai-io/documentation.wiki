@@ -40,4 +40,11 @@ The best thing to do is just start working on a table of contents and have the c
 Docs Project Structure
 ======================
 
-Luckily for us Mike already started. How he found the time is beyond me. Anyways there's a read the docs installation that was created before, I just moved it here and massaged a few things. 
+Luckily for us Mike already started. How he found the time is beyond me. Anyways there's a read the docs installation that was created before, I just moved it here and massaged a few things:
+
+* CommonMark Support Added
+* Added the GitHub Project Wiki Repositories as Git SubModules
+* Added a Vagrantfile to Constantly Autobuild the Readthedocs Website (port 8000 on VM)
+* Added some content but that's a work in progress
+
+
