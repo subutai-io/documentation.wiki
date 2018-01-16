@@ -25,8 +25,16 @@ Organization and Structure
 
 Markdown in the GitHub Wiki, and Google Docs both have weak support for organizing project documentation. Sure in a single document you can organize things but across documents and sections of a website they're not adequate tools. Other tools have emerged like [ReadTheDocs](https://readthedocs.io) to address these problems which generates a searchable website with an organized table of contents and tree. Readthedocs also hosts your project's documentation at docs.<domain> so we would have docs.subutai.io generated and hosted with a proper organization.
 
-ReadTheDocs does not organize your documentation so we're going to have to figure it out. What's the best structure. If our organization and structure is shit the tool will produce shit. Let's get this right by modeling how we want our documentation to be organized to facilitate new users and the natural progression to delve deeper into documents as users increase in their knowledge of our product. The best thing to do is just start working on a table of contents and have the community agree on it.
+ReadTheDocs does not organize your documentation, it is just a tool to help us do that. So we're going to have to figure it out. What's the best structure? If our organization and structure is messy, the tool will produce a mess. Let's get this right by modeling how we want our documentation to be organized hierarchically to facilitate and consider:
 
+* totally new users, and
+* how to feed users more knowledge slowly about the products, and 
+* what information they need in the natural progression to delve deeper without overwhelming them, and
+* separating the concerns of different kinds of people in the audience
+ * non-technical viewers and perspective users
+ * semi-technical users
+ * highly-technical IT and developer types
 
+The best thing to do is just start working on a table of contents and have the community agree on it. [Here's a good starting point.](https://goo.gl/ZwZTRj) When done we can publish and maintain it here in the [index.rst](https://github.com/subutai-io/docs/blob/master/docs/index.rst) or in some intermediate form which is easier to edit and is used to generate the index.rst.
 
 
