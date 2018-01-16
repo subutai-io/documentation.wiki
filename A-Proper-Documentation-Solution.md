@@ -78,9 +78,10 @@ Research Notes
 Looking around for things that can help us.
 
 * [Chrome Plugin to Export Google Docs as Markdown](https://goo.gl/ib59Q5) Not useful for this project perhaps because it is just a Chrome Plugin 
-* [gdocs2md](https://github.com/mangini/gdocs2md) This is useful, and it's a Google Docs script. Need to check if it works and play with it. Here's a [nice article with directions](https://lifehacker.com/this-script-converts-google-documents-to-markdown-for-e-511746113) on how you can use this script with a Google Docs document.
-* [gdoc-mardown-converter](https://github.com/supreetpal/gdoc-markdown-converter) Also a GDocs script but converts and adds documents to the G-Drive. This is nice. **TODO** Check if there's a G-Drive UNIX CLI client that allows us to pull down the G-Drive documentation root directory and overlay it into the docs directory? 
-* []()
+* [gdocs2md](https://github.com/mangini/gdocs2md) This is useful, and it's a Google Docs script. Need to check if it works and play with it. Here's a [nice article with directions](https://lifehacker.com/this-script-converts-google-documents-to-markdown-for-e-511746113) on how you can use this script with a Google Docs document. [A how to video](https://www.youtube.com/watch?v=NVSkTGjY-EA&feature=youtu.be) for using it.
+* [gdoc-mardown-converter](https://github.com/supreetpal/gdoc-markdown-converter) Also a GDocs script but converts and adds documents to the G-Drive. This is nice.
+* [Google Drive CLI Client for Linux](https://github.com/prasmussen/gdrive) G-Drive CLI client that allows us to pull down the G-Drive documentation root directory and overlay it into the docs directory. [Nice article on how to use](http://www.linuxandubuntu.com/home/google-drive-cli-client-for-linux) this.
+* [Google Marketplace Markdown Export Add-On](https://www.bettertechtips.com/how-to/convert-google-doc-to-markdown/)
 * []()
 * []()
 
