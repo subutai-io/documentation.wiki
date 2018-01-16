@@ -40,4 +40,4 @@ The best thing to do is just start working on a table of contents and have the c
 Docs Project Structure
 ======================
 
-Luckily for us Mike already started. How he found the time is beyond me. Anyways there's a read the docs installation that was created in the docs directory of the docs project. Yes yes I know this is strange but that's how I think read the docs works. 
+Luckily for us Mike already started. How he found the time is beyond me. Anyways there's a read the docs installation that was created before, I just moved it here and massaged a few things. 
