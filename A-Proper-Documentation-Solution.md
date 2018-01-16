@@ -37,4 +37,7 @@ ReadTheDocs does not organize your documentation, it is just a tool to help us d
 
 The best thing to do is just start working on a table of contents and have the community agree on it. [Here's a good starting point.](https://goo.gl/ZwZTRj) When done we can publish and maintain it here in the [index.rst](https://github.com/subutai-io/docs/blob/master/docs/index.rst) or in some intermediate form which is easier to edit and is used to generate the index.rst.
 
+Docs Project Structure
+======================
 
+Luckily for us Mike already started. How he found the time is beyond me. Anyways there's a read the docs installation that was created in the docs directory of the docs project. Yes yes I know this is strange but that's how I think read the docs works. 
