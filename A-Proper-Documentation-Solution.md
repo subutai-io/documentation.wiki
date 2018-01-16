@@ -31,9 +31,9 @@ ReadTheDocs does not organize your documentation, it is just a tool to help us d
 * how to feed users more knowledge slowly about the products, and 
 * what information they need in the natural progression to delve deeper without overwhelming them, and
 * separating the concerns of different kinds of people in the audience
- * non-technical viewers and perspective users
- * semi-technical users
- * highly-technical IT and developer types
+  ** non-technical viewers and perspective users
+  ** semi-technical users
+  ** highly-technical IT and developer types
 
 The best thing to do is just start working on a table of contents and have the community agree on it. [Here's a good starting point.](https://goo.gl/ZwZTRj) When done we can publish and maintain it here in the [index.rst](https://github.com/subutai-io/docs/blob/master/docs/index.rst) or in some intermediate form which is easier to edit and is used to generate the index.rst.
 
