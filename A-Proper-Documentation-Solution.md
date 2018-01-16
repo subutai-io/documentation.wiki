@@ -42,9 +42,40 @@ Docs Project Structure
 
 Luckily for us Mike already started. How he found the time is beyond me. Anyways there's a read the docs installation that was created before, I just moved it here and massaged a few things:
 
-* CommonMark Support Added
-* Added the GitHub Project Wiki Repositories as Git SubModules
-* Added a Vagrantfile to Constantly Autobuild the Readthedocs Website (port 8000 on VM)
-* Added some content but that's a work in progress
+* RTDs CommonMark Support Added (to render GitHub Wiki Markdown)
+* Added the GitHub Project Wiki Repositories as Git SubModules Under `projects` Folder
+* Added a Vagrantfile for easy to use infrastructure to constantly auto build the RTD Website (served on port 8000 on VM)
+* Added some content but that's a work in progress ...
+
+Aims
+----
+
+* Reference Google Docs in TOC Tree to be included into RTD site build, after export as Markdown
+* Reference GitHub Wiki Markdown Documents in TOC Tree to render in RTD site build
+* Create a convention to tag Google Docs, and GitHub Wiki Markdown docs to automate inclusion in RTD TOC Tree
+* Automate everything so management overheads are extremely minimal
+  * Edit Google Docs and it changes automatically incorporate into RTD
+  * Edit GitHub Wiki Docs and it changes automatically incorporate into RTD
+  * If problems arise and the automation fails we are immediately notified
+
+How to get there?
+-----------------
+
+To get to the ultimate vision we need to:
+
+* Define and use conventions on organizing and tagging documentation in GitHub Wiki and Google Docs
+* Research access API for Google Docs and write a script:
+  * that is aware of our conventions above
+  * downloads the Markdown exports from Google Docs
+  * adds them to TOC Tree of RTD
+* Research how to generate GitHub Wiki Sidebar and TOC for Project Organization in GitHub:
+  * script must generate these materials so project wiki docs look organized in GitHub
+  * script must use conventions (tags) to add Markdown pages to the RTD TOC tree
+
+ 
+
+
+
+
 
 
