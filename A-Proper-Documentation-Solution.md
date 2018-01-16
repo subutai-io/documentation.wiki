@@ -82,7 +82,8 @@ Looking around for things that can help us.
 * [gdoc-mardown-converter](https://github.com/supreetpal/gdoc-markdown-converter) Also a GDocs script but converts and adds documents to the G-Drive. This is nice.
 * [Google Drive CLI Client for Linux](https://github.com/prasmussen/gdrive) G-Drive CLI client that allows us to pull down the G-Drive documentation root directory and overlay it into the docs directory. [Nice article on how to use](http://www.linuxandubuntu.com/home/google-drive-cli-client-for-linux) this.
 * [Google Marketplace Markdown Export Add-On](https://www.bettertechtips.com/how-to/convert-google-doc-to-markdown/)
-* []()
+* [Adding Sidebar, Header and Footer to GitHub Wiki](http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
+* [Automatically Generate Sidebar Scripts](https://github.com/adriantanasa/github-wiki-sidebar)
 * []()
 
 Conventions
