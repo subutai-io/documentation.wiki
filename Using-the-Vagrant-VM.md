@@ -15,17 +15,24 @@ There are a few configuration tasks that need to be taken care of to properly us
 The VM sets up a Google Drive CLI client while provisioning. If you do not specify an environment variable called GDRIVE_TOKEN_FILE, either on the command line, or export it in your shell's profile file, then you'll get the following warning at the end of the provisioning step:
 
 ```shell
-==> default: Running provisioner: file...
 ==> default: Running provisioner: shell...
     default: Running: inline script
-    default: Google drive client not initialized. Setup token file and re-provision.
-    default: Will not attempt site generation or start sphinx auto build daemon.
+    default: Google drive client could not initialize.
+    default:
+    default: Setup bearer token file and re-provision with vagrant.
+    default: Will NOT attempt site generation or start sphinx auto
+    default: build daemon. See the following wiki for more information:
+    default:
+    default: https://github.com/subutai-io/docs/wiki/Using-the-Vagrant-VM
+    default:
     default: Existing with non-zero status.
 The SSH command responded with a non-zero exit status. Vagrant
 assumes that this means the command failed. The output for this command
 should be in the log above. Please read the output to determine what
 went wrong.
 ```
+
+### Let's create the bearer token file
 
 We're going to create the token file, save it somewhere safe, and setup this GDRIVE_TOKEN_FILE environment parameter to point to it. Follow these steps with the VM up:
 
@@ -40,7 +47,7 @@ Now you have a bearer token file in the host system right in the root of the pro
 
 ```shell
 if [ ! -f $HOME/.ssh ]; then
-  mkdir $HOME/.ssh
+  mkdir -p $HOME/.ssh
   chmod 700 $HOME/.ssh
 fi
 
