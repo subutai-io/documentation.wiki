@@ -2,9 +2,14 @@ You've probably already noticed a Vagrantfile at the root of the git repository.
 
 You'll need at least [Vagrant 2.0.1](https://www.vagrantup.com/downloads.html) and [VirtualBox 5.1.x](https://www.virtualbox.org/wiki/Downloads) installed to get started.
 
+Working Directory
+-----------------
+
+The VM maps the current project directory `.` to /readthedocs. This is where all the work is done. This is where the documents are downloaded from the `readthedocs` folder and merged into the hierarchy. Upon a `vagrant ssh` do not be surprised if you do not find anything in the subutai user's home directory.
+
 VM Configuration
 ----------------
- 
+
 There are a few configuration tasks that need to be taken care of to properly use this VM. If you do not have a token bearer file available or don't even know what that is, go ahead and fire up the VM even though there will be some problems.
 
 `vagrant up`
