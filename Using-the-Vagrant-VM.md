@@ -54,9 +54,7 @@ export GDRIVE_TOKEN_FILE=$HOME/.ssh/token_v2.json
 vagrant provision
 ```
 
-
-
-
+If everything goes well then you'll see the output look something like this: of course with different values for your account. This means your account access to your google drive is configured.
 
 ```shell
     default: 2018-01-17 13:15:00 (1.72 MB/s) - ‘/usr/local/bin/gdrive’ saved [7805504]
