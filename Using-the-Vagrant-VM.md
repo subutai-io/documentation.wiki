@@ -5,7 +5,7 @@ You'll need at least [Vagrant 2.0.1](https://www.vagrantup.com/downloads.html) a
 Working Directory
 -----------------
 
-The VM maps the current project directory `.` to /readthedocs. This is where all the work is done. This is where the documents are downloaded from the `readthedocs` folder and merged into the hierarchy. Upon a `vagrant ssh` do not be surprised if you do not find anything in the subutai user's home directory.
+The Vagrantfile maps the current project directory on the host `.` to `/readthedocs` on the guest VM. This is where all the work is done. This is where the documents are downloaded from the `readthedocs` folder in a Google Drive and merged into the hierarchy. Upon a `vagrant ssh` you'll be in the subutai user's home directory, so do not be surprised if you do not find anything associated with the documentation there.
 
 VM Configuration
 ----------------
