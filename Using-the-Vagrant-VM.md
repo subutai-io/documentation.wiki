@@ -11,7 +11,7 @@ There are a few configuration tasks that need to be taken care of to properly us
 
 The VM sets up a Google Drive CLI client while provisioning. If you do not specify an environment variable called GDRIVE_TOKEN_FILE, either on the command line, or export it in your shell's profile file, then you'll get the following warning at the end of the provisioning step:
 
-```shell
+```console
 ==> default: Running provisioner: shell...
     default: Running: inline script
     default: Google drive client could not initialize.
@@ -56,7 +56,7 @@ vagrant provision
 
 If everything goes well, then you'll see the output look something like this: of course with different values for your account. This means your account access to your google drive is configured.
 
-```shell
+```console
     default: 2018-01-17 13:15:00 (1.72 MB/s) - ‘/usr/local/bin/gdrive’ saved [7805504]
     default: net.ipv4.conf.enp0s8.route_localnet = 1
 ==> default: Running provisioner: file...
