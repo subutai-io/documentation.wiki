@@ -1,6 +1,4 @@
-<!--
-Comment test
--->
+<!-- PARENT_PATH: /Guide -->
 
 There have been several questions about how this all works. Some of the questions raised:
 
@@ -42,6 +40,24 @@ The GitHub Wiki based on the [Gollum](https://github.com/gollum/gollum/wiki) Wik
 How do you organize new documents created through the GitHub Wiki UI in the TOC?
 ```
 
-Can we upload md file to google docs and edit and position them there in the hierarchy too?
-Can we mark pages with non-visual Markdown elements to enable linkage to TOC?
+There are two mechanisms we can use to deal with the semi-automatic placement of Markdown documents in the TOC and in the generated _Sidebar. 
+
+### Non-Visual Comment Parameters
+
+Optional non-visual path parameter can be embedded in the Markdown document stating the documents parent path, hence its position in the Git hierarchy, the TOC and the _Sidebar. A GitHub post commit hook, or build task can handle moving the file into position and/or triggering TOC and _Sidebar rewrites. Without the parent path parameter the Markdown file is left in the root of the hierarchy. If that's not what is optimal or intended, then the job of categorizing it is left up to others. The parameter can be used like so and must be the first comment in the document:
+
+```
+<!-- PARENT_PATH: /Guide -->
+```
+
+### Upload to Google Docs
+
+We can upload all missing md files authored through the GitHub Wiki up to Google Drive, and have staff edit and position it based on category into the hierarchy. If something is not properly positioned it can eventually be managed. It will be seen in the GitHub Wiki as misplaced, and in the Google Drive and will attract attention.
+
+We can also add hooks to inform the documentation staff of a new addition that has no such PARENT_PATH, placement parameter. Someone can respond to it.
+
+Conclusions
+-----------
+
+This approach makes it so we can all author technical and non-technical documents for the overall unified RTD document for the organization using our preferred mechanism through Google Docs and the GitHub Wiki. Checkouts with manual editing of the Markdown files are also supported.
 
