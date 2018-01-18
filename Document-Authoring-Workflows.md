@@ -44,10 +44,12 @@ There are two mechanisms we can use to deal with the semi-automatic placement of
 
 ### Non-Visual Comment Parameters
 
-Optional non-visual path parameter can be embedded in the Markdown document stating the documents parent path, hence its position in the Git hierarchy, the TOC and the _Sidebar. A GitHub post commit hook, or build task can handle moving the file into position and/or triggering TOC and _Sidebar rewrites. Without the parent path parameter the Markdown file is left in the root of the hierarchy. If that's not what is optimal or intended, then the job of categorizing it is left up to others. The parameter can be used like so and must be the first comment in the document:
+Optional non-visual path parameter can be embedded in the Markdown document stating the documents parent path, hence its position in the Git hierarchy, the TOC and the _Sidebar. A GitHub post commit hook, or build task can handle moving the file into position and/or triggering TOC and _Sidebar rewrites. Without the parent path parameter the Markdown file is left in the root of the hierarchy. If that's not what is optimal or intended, then the job of categorizing it is left up to others. The parameter can be used like so and must be the first comment in the document with the key starting on a new line:
 
 ```
-<!-- PARENT_PATH: /Guide -->
+<!-- 
+PARENT_PATH: /Guide
+-->
 ```
 
 ### Upload to Google Docs
