@@ -19,4 +19,19 @@ The VM used to generate the RTD site does the following:
 
 The plan is to have maintainers of the RTD site, manage the directory hierarchy and documents through Google Drive and author content through Google Docs for semi-technical project information, and through the GitHub Wiki for technical project specific information. 
 
+Removing the Confusion
+----------------------
+
 Some confusion starts to occur though, when considering existing Markdown documents authored through the GitHub Wikis. The same problem occurs with how to deal with the restructuredText documents of this project as well.
+
+### RestructureText Documents
+
+I'm leaning towards completely replacing the restructuredText documents with Google Docs versions, minus the ones like `index.rst` that are absolutely required. This way there is no need to manually maintain the restructuredText documents at all. The present content for some of them can easily be relocated to Google Docs and we can let the script just link them into the TOC in an automated fashion.
+
+### Existing Markdown
+
+Unlike the rarely used restructuredText documents, which are easily converted, the Markdown documents will keep being authored through the GitHub Wiki. Developers and the community are very used to this mechanism of authoring content. Plus technical GitHub users have a tendency to view project specific technical documentation on the Wiki of the project if not straight in the Readme.md files.
+
+They even have dual paths to the documents: (1) through the GitHub Wiki UI, or (2) through the Git UI which automatically recognized markdown documents and offers a rich text or "almost" WSYWIG editor for editing them right in the file view of git.
+
+Here we have some problems to overcome. 
