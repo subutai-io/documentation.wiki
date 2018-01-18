@@ -49,6 +49,7 @@ Optional non-visual path parameter can be embedded in the Markdown document stat
 ```
 <!-- 
 PARENT_PATH: /Guide
+ORIGIN: [github|gdocs]
 -->
 ```
 
