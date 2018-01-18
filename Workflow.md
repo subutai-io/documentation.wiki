@@ -1,3 +1,7 @@
+<!--
+Comment test
+-->
+
 There have been several questions about how this all works. Some of the questions raised:
 
 1. Where are all the `dot.md` files? I can only see docx versions.
@@ -32,6 +36,12 @@ I'm leaning towards completely replacing the restructuredText documents with Goo
 
 Unlike the rarely used restructuredText documents, which are easily converted, the Markdown documents will keep being authored through the GitHub Wiki. Developers and the community are very used to this mechanism of authoring content. Plus technical GitHub users have a tendency to view project specific technical documentation on the Wiki of the project if not straight in the Readme.md files.
 
-They even have dual paths to the documents: (1) through the GitHub Wiki UI, or (2) through the Git UI which automatically recognized markdown documents and offers a rich text or "almost" WSYWIG editor for editing them right in the file view of git.
+The GitHub Wiki based on the [Gollum](https://github.com/gollum/gollum/wiki) Wiki is poorly suited to manage content in a hierarchy. Even if you put Markdown documents into a file hierarchy they are viewed flat. You have to use the _Sidebar.md file to organize for hierarchy. We can easily generate this _Sidebar.md file based on the directory hierarchy. However, when creating a new GitHub Wiki document, through the GitHub interface there's really no way to specify where that document will be dropped. It will be put at the root of the git repository used for the wiki. So the problem to solve is, 
 
-Here we have some problems to overcome. 
+```
+How do you organize new documents created through the GitHub Wiki UI in the TOC?
+```
+
+Can we upload md file to google docs and edit and position them there in the hierarchy too?
+Can we mark pages with non-visual Markdown elements to enable linkage to TOC?
+
