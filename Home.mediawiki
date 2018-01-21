@@ -1,4 +1,3 @@
 Welcome to Subutai Docs.
 
 * [[Install Peer on Debian Server]]
-* [[Build snap with Docker Container]]
