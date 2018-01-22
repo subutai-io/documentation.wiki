@@ -4,7 +4,7 @@ These are directions for those using Google Docs to author content for the searc
 
 > **Garbage in garbage out!**
 
-There's nothing Google Docs, RTD or this project can do for stupidity, laziness, carelessness, and just a disregard for doing things properly. We can't help cosmonauts either!
+There's nothing Google Docs, RTD or this project can do for stupidity, laziness, carelessness, and just a disregard for doing things properly. We can't help cosmonauts in their own universe either! We all need to get with the program. Y'all know what I mean.
 
 ## Google Drive: `readthedocs`
 
@@ -18,14 +18,14 @@ The shared Google Drive folder named `readthedocs` is the root of the file and d
 - Community
 - Resources
 
-The Projects area for now is banned. Don't put anything in there. Presently only the Markdown files from the wiki are processed in that folder. Maybe we'll add the ability to use Google Docs to add documentation there but it gets sync'd to the GitHub Wikis of the projects and requires special consideration. Some other general rules to follow:
+The Projects area for now is banned. Don't put anything in there. Presently only the Markdown files from the wiki are processed in that folder. Maybe we'll add the ability to use Google Docs to add documentation there but it gets sync'd to the GitHub Wikis of the projects and requires special consideration to avoid conflicts. We'll deal with that but later. Some other general rules to follow:
 
 - **DO NOT** put PDF files in there!
 - **DO NOT** put WORD or ODT files that were produced in MS Word or Open Office there! Author docs in G-Docs from scratch!
 - **DO NOT** enable folder sync on your desktop computer!
 - **DO NOT** author partial content there, transfer it from somewhere else after you're done done!
 
-The last item is important. You put a doc in and it gets generated and put into the documentation. The system makes life easier, but it also makes it easier to shoot yourself in the foot. 
+The last item is important. You put a doc in and it gets generated and put into the documentation. The system makes life easier, but it also makes it easier to **shoot yourself in the foot**. Please take this seriously until we have some reliable controls in place. 
 
 ## Document Structure
 
