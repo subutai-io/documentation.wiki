@@ -25,7 +25,9 @@ The Projects area for now is banned. Don't put anything in there. Presently only
 - **DO NOT** enable folder sync on your desktop computer!
 - **DO NOT** author partial content there, transfer it from somewhere else after you're done done!
 
-The last item is important. You put a doc in and it gets generated and put into the documentation. The system makes life easier, but it also makes it easier to **shoot yourself in the foot**. Please take this seriously until we have some reliable controls in place. 
+The last item is important but presently we have no choice for testing. However the good news is we have not automated site deployment so you are still safe until we do. Once we have automated deployment putting a doc in will generate and deploy it to the documentation website. The system and auto deployment will make life easier, but it also makes it easier to **shoot yourself in the foot**.
+
+Please take this seriously until we have some reliable controls in place. Keep asking in the #documentation room about the automation status. We will **NOT** enable automated site deployment until we are all confident on the initial content. Then we need to change the work. There are some ideas around having a `readthedocs_dev` folder, but that's in the future.
 
 ## Document Structure
 
@@ -50,6 +52,12 @@ You can control ordering by prefixing a number followed by an underscore to docu
 If there is no H1 header (that's a `title` in Google Docs), the name of the file will be used as the H1 header and injected automatically. The left hand side table of contents will use the file name, spaces replacing either 
 
 Everything depends on proper document structure. Always use proper headings in your Google Docs. **DO NOT increase the font, and make the text bold!** We're relaxing the absolute adherence to structure to make it so you don't have to learn restructureText (ooh the irony in the name). However that means you need to seriously adhere to headings.
+
+### Testing
+
+Until we enable automated deployment, you can author content directly in the `readthedocs` directory. After auto deployment we have to have a transitioning scheme to prevent deploying content that is not ready. Keep up to date with the #documentation room to track this status.
+
+So author your content in the `readthedocs` directory. Use the Vagrantfile and VM to generate content. See [Using the Vagrant VM](https://github.com/subutai-io/docs/wiki/Using-the-Vagrant-VM). You can generate the full RTD site and navigate to your pages to check how they look.
 
 # Updates
 
