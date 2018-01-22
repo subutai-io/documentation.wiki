@@ -29,9 +29,7 @@ The last item is important. You put a doc in and it gets generated and put into 
 
 ## Document Structure
 
-```
-The information here will change. Check the updates section at the end of this document for more clarification. We will try to edit this section to inline those changes but might just quickly add an update block.
-```
+> The information here will change. Check the updates section at the end of this document for more clarification. We will try to edit this section to inline those changes but might just quickly add an update block.
 
 ### Document Names
 
