@@ -41,13 +41,11 @@ The names you use for the documents created under the `readthedocs` folder are u
 
 > I'm writing a guide and the order of files is important?
 
-You can add a number followed by an underscore to documents to position them in the TOC. This will be ignored when generating the title of the document. When documents are not index prefixed, they're added at the end in alphanumeric sorting order. 
+You can add a number followed by an underscore to documents to position them in the TOC. This will be ignored when generating the title of the document in the TOC. For example a GDoc named 1_foo will be order before a GDoc named 2_bar in the same folder. Their titles will be Foo and Bar in the TOC respectively. When documents are not index prefixed, they're added at the end in alphanumeric sorting order. 
 
 If there is no H1 header (that's a `title` in Google Docs), the name of the file will be used as the H1 header and injected automatically. The left hand side table of contents will use the file name, spaces replacing either 
 
 Everything depends on proper document structure. Always use proper headings in your Google Docs. **DO NOT increase the font, and make the text bold!** We're relaxing the absolute adherence to structure to make it so you don't have to learn restructureText (ooh the irony in the name). However that means you need to seriously adhere to headings.
-
-
 
 # Updates
 
