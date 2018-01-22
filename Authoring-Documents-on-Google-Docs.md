@@ -41,7 +41,7 @@ The names you use for the documents created under the `readthedocs` folder are u
 
 > **QUESTION**: I'm writing guides for the products under the `Products` directory in Google Drive and the order of the files is important? How can I control the ordering of documents in the Peer, Router, or Hub directories?
 
-Document ordering in the TOC affects also affects the RTD `next` and `prev` buttons on the bottom of each page. These are nice features for implementing guides with a specific flow.  
+Document ordering in the TOC also affects the RTD `next` and `prev` buttons on the bottom of each page. These are nice features for implementing guides with a specific flow.  
 
 You can control ordering by prefixing a number followed by an underscore to documents to position them in the TOC. The number will be ignored when generating the title of the document in the TOC. For example a GDoc named 1_foo will be order before a GDoc named 2_bar in the same folder. Their titles will be Foo and Bar in the TOC. When documents are not index prefixed, they're added at the end in alphanumeric sorting order. 
 
