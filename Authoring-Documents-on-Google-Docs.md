@@ -4,7 +4,7 @@ These are directions for those using Google Docs to author content for the searc
 
 > **Garbage in garbage out!**
 
-There's nothing Google Docs, RTD or this project can do for stupidity, laziness, carelessness, and just a disregard for doing things properly. We can't help cosmonauts in their own universe either! We all need to get with the program. Y'all know what I mean.
+There's nothing Google Docs, RTD, or this project can do for stupidity, laziness, carelessness, and just a disregard for following directions and doing things properly. We can't help cosmonauts in their own universe either! We all need to get with the program and be alert. Y'all know what I mean.
 
 ## Google Drive: `readthedocs`
 
