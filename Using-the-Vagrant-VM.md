@@ -42,7 +42,7 @@ We're going to create the token file, save it somewhere safe, and setup this GDR
 2. Once inside as the subutai user execute the command `gdrive about`
 3. You'll get prompted by a long assed URL to get a verification token. Copy that URL and paste it into a browser. You will be asked to authenticate into your Google Drive and you'll get a verification code. Copy that from the browser.
 4. Paste the verification code into the shell and hit return. This will generate the following file: `/home/subutai/.gdrive/token_v2.json`.
-5. Copy `/home/subutai/.gdrive/token_v2.json` to /vagrant with the following command to transfer it to your root directory. **WARNING**: Whatever you do be very careful not to commit it to this repository 👎 .
+5. Copy `/home/subutai/.gdrive/token_v2.json` to /readthedocs with the following command to transfer it to your root directory. **WARNING**: Whatever you do be very careful not to commit it to this repository 👎 .
 6. Exit the shell.
 
 Now you have a bearer token file in the host system right in the root of the project. Let's move it over to somewhere safe. The best place is where you keep your ssh security credentials since the directory is mod 700. Issue the following commands:
