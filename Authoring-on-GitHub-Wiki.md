@@ -27,6 +27,14 @@ Here's how the Agent Project's GitHub Wiki sections appear in the generated RTD 
 
 ![Agent's Wiki in RTD](https://github.com/subutai-io/docs/wiki/images/agent_wiki_in_rtd.png)
 
+## Structure
+
+Just like in Google Docs using headings properly is important. Garbage in garbage out. 
+
+Although nothing specific is needed from GitHub Wiki markdown page authors other than common sense to organize their page headings correctly, the system does a few things that authors should be aware of. Before generating restructuredText from a Markdown page, the name of the file is used to generate a title header. The dashes for spaces that are used by the GitHub Wiki are replaced with spaces to generate the title. So please think twice when creating the page because it becomes the title which is displayed in the table of contents for the project.
+
+> There seems to be a lot of prefixes being used like [Automation] etc to make up for the fact that people just did not know about the sidebar feature for organizing issues. This should be removed and the proper PARENT_PATH set to organize the documentation from now on.
+
 <!--
 PARENT_PATH: /Guides
 ORIGIN: github
