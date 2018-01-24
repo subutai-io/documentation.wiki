@@ -83,7 +83,6 @@ Looking around for things that can help us.
 * [Google Marketplace Markdown Export Add-On](https://www.bettertechtips.com/how-to/convert-google-doc-to-markdown/)
 * [Adding Sidebar, Header and Footer to GitHub Wiki](http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
 * [Automatically Generate Sidebar Scripts](https://github.com/adriantanasa/github-wiki-sidebar)
-* []()
 
 Conventions
 ===========
