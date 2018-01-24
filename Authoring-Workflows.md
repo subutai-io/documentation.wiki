@@ -61,3 +61,8 @@ Conclusions
 -----------
 
 This approach makes it so we can all author technical and non-technical documents for the overall unified RTD document for the organization using our preferred mechanism through Google Docs and the GitHub Wiki. Checkouts with manual editing of Markdown files are also supported.
+
+<!--
+PARENT_PATH: /
+ORIGIN: github
+-->
