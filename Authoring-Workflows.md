@@ -1,5 +1,3 @@
-# Document Authoring Workflows
-
 Before answering some questions it might help everyone understand the workflows this project enables and how we can use it to collaboratively author content for our readthedocs site.
 
 ## Content Sources
