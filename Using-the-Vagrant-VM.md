@@ -76,5 +76,9 @@ If everything goes well, then you'll see the output look something like this: of
 
 If you have not setup the `GDRIVE_RTD_ROOT` environment variable with the identifier of the `readthedocs` root in your Google Drive, this will tell you to do so if it finds such a folder in a listing. If it cannot then you will have to set the value yourself. You can export this value in your shell's profile file.
 
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
 
 
