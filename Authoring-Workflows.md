@@ -1,19 +1,17 @@
 # Document Authoring Workflows
 
-Before answering each one of these questions it might help everyone understand the workflows this project enables and how we can use it to collaboratively author content for our readthedocs site.
+Before answering some questions it might help everyone understand the workflows this project enables and how we can use it to collaboratively author content for our readthedocs site.
 
-The plan is to have maintainers of the RTD site, manage the directory hierarchy and documents through Google Drive and author content through Google Docs for semi-technical project information, and through the GitHub Wiki for technical project specific information.
+## Content Sources
 
-**NOTE**: The generated Markdown documents are never committed to this repository. They are always downloaded and generated every time. They are marked with a comment embedded with an `ORIGIN` attribute to show they were generated from Google Docs:
+The plan is to have maintainers of the RTD site manage the directory hierarchy and documents through Google Drive and author content through Google Docs for semi-technical project information. Developers of projects author content through the GitHub Wiki for more technical project specific information. 
 
-```
-<!--
-ORIGIN: gdocs
--->
-```
+We broke down how to author content into separate guides depending on whether you use Google Docs or the GitHub Wiki:
 
-Removing the Confusion
-----------------------
+- [Authoring on Google Docs](https://github.com/subutai-io/readthedocs/wiki/Authoring-on-Google-Docs)
+- [Authoring on GitHub Wiki](https://github.com/subutai-io/readthedocs/wiki/Authoring-on-GitHub-Wiki) 
+
+## Removing the Confusion
 
 Some confusion starts to occur though, when considering existing Markdown documents authored through the GitHub Wikis. The same confusion occurred with how to handle the restructuredText documents in this project.
 
