@@ -1,7 +1,4 @@
-# A Proper Documentation Solution
-
-The Current Mess
-================
+# The Mess
 
 It's really important to list where we are, so we can see, where we need to go with our documentation.
 
@@ -112,4 +109,3 @@ TODO add this stuff!
 PARENT_PATH: /Proposals
 ORIGIN: github
 -->
-
