@@ -5,7 +5,7 @@
 
 <details><summary><a href=https://github.com/subutai-io/readthedocs/wiki/Proposals><b>Proposals</b></a></summary>
    
-   [Unified Documentation Solution](https://github.com/subutai-io/readthedocs/wiki/Unified-Documentation-Solution)    
+   [Unified Documentation](https://github.com/subutai-io/readthedocs/wiki/Unified-Documentation)    
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/readthedocs/wiki/Guides><b>Guides</b></a></summary>
