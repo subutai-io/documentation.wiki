@@ -12,8 +12,8 @@
 
 <details><summary><a href=https://github.com/subutai-io/readthedocs/wiki/Guides><b>Guides</b></a></summary>
    
-   [Authoring Documents on GitHub Wiki](https://github.com/subutai-io/readthedocs/wiki/Authoring-Documents-on-GitHub-Wiki)    
-   [Authoring Documents on Google Docs](https://github.com/subutai-io/readthedocs/wiki/Authoring-Documents-on-Google-Docs)    
+   [Authoring on GitHub Wiki](https://github.com/subutai-io/readthedocs/wiki/Authoring-on-GitHub-Wiki)    
+   [Authoring on Google Docs](https://github.com/subutai-io/readthedocs/wiki/Authoring-on-Google-Docs)    
    [Using the Vagrant VM](https://github.com/subutai-io/readthedocs/wiki/Using-the-Vagrant-VM)    
 </details>
 
