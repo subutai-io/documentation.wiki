@@ -1,3 +1,5 @@
+# Using The Vagrant VM
+
 You've probably already noticed a Vagrantfile at the root of the git repository. This Vagrantfile can be used to fire up a VM with everything needed to build the RTD website with materials from GitHub and Google Docs. 
 
 You'll need at least [Vagrant 2.0.1](https://www.vagrantup.com/downloads.html) and [VirtualBox 5.1.x](https://www.virtualbox.org/wiki/Downloads) installed to get started.
@@ -76,5 +78,8 @@ If everything goes well, then you'll see the output look something like this: of
 
 If you have not setup the `GDRIVE_RTD_ROOT` environment variable with the identifier of the `readthedocs` root in your Google Drive, this will tell you to do so if it finds such a folder in a listing. If it cannot then you will have to set the value yourself. You can export this value in your shell's profile file.
 
-
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
 

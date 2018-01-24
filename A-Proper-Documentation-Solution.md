@@ -1,3 +1,5 @@
+# A Proper Documentation Solution
+
 The Current Mess
 ================
 
@@ -106,4 +108,8 @@ Things are already deep down in the TOC since project Wiki folders are deep down
 TODO add this stuff!
 
 
+<!--
+PARENT_PATH: /Proposals
+ORIGIN: github
+-->
 

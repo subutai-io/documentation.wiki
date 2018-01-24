@@ -29,3 +29,8 @@ Here's how the Agent Project's GitHub Wiki sections appear in the generated RTD 
 
 ![Agent's Wiki in RTD](https://github.com/subutai-io/docs/wiki/agent_wiki_in_rtd.png)
 
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
+

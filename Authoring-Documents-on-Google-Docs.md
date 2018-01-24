@@ -64,3 +64,9 @@ So author your content in the `readthedocs` directory. Use the Vagrantfile and V
 ## Sun Jan 21 17:14:35 UTC 2018
 
 In it's present state, only documents in the Products folder are pulled in from Google Docs. This will change gradually as we use this system more.
+
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
+
