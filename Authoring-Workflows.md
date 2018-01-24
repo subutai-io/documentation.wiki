@@ -1,11 +1,5 @@
 # Document Authoring Workflows
 
-There have been several questions about how this all works. Some of the questions raised:
-
-1. Where are all the `dot.md` files? I can only see docx versions.
-2. Can I check out the `dot.rst` files and commit them back directly to Github, or should I instead change the files on Google Drive, convert to Markdown and sync from there?
-3. And another part I'm still trying to figure out is the Projects dir. Are those links to wikis in GitHub projects? Will then RTD import the contents of the wiki pages, or only link to them on GitHub?
-
 Before answering each one of these questions it might help everyone understand the workflows this project enables and how we can use it to collaboratively author content for our readthedocs site.
 
 The plan is to have maintainers of the RTD site, manage the directory hierarchy and documents through Google Drive and author content through Google Docs for semi-technical project information, and through the GitHub Wiki for technical project specific information.
@@ -43,6 +37,30 @@ PARENT_PATH: /Guide
 ORIGIN: github
 -->
 ```
+
+Frequently Asked Questions
+--------------------------
+There have been several questions about how this all works. Some of the questions raised:
+
+> Where are all the `dot.md` files? I can only see docx files.
+
+This all depends where you are in the hierarchy. The Markdown files usually come from GitHub Wiki pages in project wikis. These wikis are backed by their own git repository. (Talk about eating your own dog food :+1:) These repositories are added submodules attached under the `Projects` folder.
+
+The files pulled in from Google Docs are docx files. These will predominantly be found everywhere other than under the `Projects` directory. 
+
+**NOTE**: At the present time no docx files dropped into or below `Projects` will be converted or integrated into the RTD site.
+
+> Can I check out the `dot.rst` files and commit them back directly to Github, or should I instead change the files on Google Drive, convert to Markdown and sync from there?
+
+Way back, Mike kicked ass and whipped up an RTD site for us using restructuredText. We still have some of these docs in the repository, however they're old and need to be removed. The idea here is to not use restructuredText and stick to just Google Docs or GitHub Wiki pages.
+
+> So what do we do with the restructuredText documents?
+
+These should be converted to Google Docs and we can generate the restructuredText from them. They will need to be edited and maintained overtime. So it makes sense to use gdocs for that since its much easier for writers.
+
+> And another part I'm still trying to figure out is the Projects dir. Are those links to wikis in GitHub projects? Will then RTD import the contents of the wiki pages, or only link to them on GitHub?
+
+First questions answer is **YES**. It will import them. There's a specific reason for that which needs to be made clear in case someone whats to change this in the future. We're not going to readthedocs because of the pretty site it generates. Even the unified single documentation site is somewhat ancillary since we can link to docs in wikis too. The main reason is to have all our docs searchable from one place.
 
 Conclusions
 -----------
