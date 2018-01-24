@@ -1,5 +1,3 @@
-# Authoring Documents on Google Docs
-
 These are directions for those using Google Docs to author content for the searchable RTD website generate by this project. Perhaps the most important thing we can say to you:
 
 > **Garbage in garbage out!**
