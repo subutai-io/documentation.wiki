@@ -27,7 +27,7 @@ The RTD site uses this organization to place your documents appropriately in the
 
 Here's how the Agent Project's GitHub Wiki sections appear in the generated RTD site:
 
-![Agent's Wiki in RTD](https://github.com/subutai-io/docs/wiki/agent_wiki_in_rtd.png)
+![Agent's Wiki in RTD](https://github.com/subutai-io/docs/wiki/images/agent_wiki_in_rtd.png)
 
 <!--
 PARENT_PATH: /Guides
