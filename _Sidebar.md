@@ -1,4 +1,6 @@
 
+[**Authoring Workflows**](https://github.com/subutai-io/readthedocs/wiki/Authoring-Workflows)
+
 <details><summary><a href=https://github.com/subutai-io/readthedocs/wiki/Proposals><b>Proposals</b></a></summary>
    
    [A Proper Documentation Solution](https://github.com/subutai-io/readthedocs/wiki/A-Proper-Documentation-Solution)    
@@ -6,7 +8,6 @@
 
 <details><summary><a href=https://github.com/subutai-io/readthedocs/wiki/Uncategorized><b>Uncategorized</b></a></summary>
    
-   [Document Authoring Workflows](https://github.com/subutai-io/readthedocs/wiki/Document-Authoring-Workflows)    
    [Implementation Details](https://github.com/subutai-io/readthedocs/wiki/Implementation-Details)    
 </details>
 
