@@ -21,7 +21,7 @@ ORIGIN: github
 
 The PARENT_PATH attribute categorizes wiki pages into a tree. The root of the tree `/` can also be used. In that case, the files are put at the top level. This is the case for some of the documents in the Agent Wiki. Authors should use this marker to categorize their pages to better organize their respective project wikis. If you do **NOT** have this attribute specified the documentation system put's the Wiki page under an `/Uncategorized` section. 
 
-![Agent Wiki's Sidebar](https://github.com/subutai-io/docs/wiki/agent_wiki_sidebar.png)
+![Agent Wiki's Sidebar](https://github.com/subutai-io/docs/wiki/images/agent_wiki_sidebar.png)
 
 The RTD site uses this organization to place your documents appropriately in the right sections and make them expandable. The hierarchy you use on the GitHub Wiki is maintained in the Subutai Documentation generated.
 
