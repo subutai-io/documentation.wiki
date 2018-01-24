@@ -1,5 +1,3 @@
-# Authoring Documents on GitHub Wiki
-
 Developers on Subutai Projects use the GitHub Wiki to quickly add documentation for other developers and for users. The Wiki's of projects host important information useful to everyone and we need to make it all searchable and part of the entire Subutai Documentation set with RTD. Besides this the documentation system also helps to organize the GitHub Wiki. 
 
 ## Wiki Sidebar
