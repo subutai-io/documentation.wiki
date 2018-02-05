@@ -8,7 +8,7 @@ The GitHub Wiki has a feature where the following files if present effect how th
 - **_Footer.md** this is used to generate a footer at the bottom of every page
 - **_Header.md** as the name suggests is used to generate a header at the top of every page
 
-The documentation system will automatically generate a *_Sidebar.md* file when it runs and commit it to the wiki repositories. It uses a PARENT_PATH attribute in an HTML comment at the end of each Wiki Markdown file to determine how to organize the documentation for you. As an example take a look at the [Subutai Agent Wiki](https://github.com/subutai-io/agent/wik). Some of the pages are under an expandable CLI folder on the sidebar. The CLI command Markdown files in the wiki contain the following at the end of the file:
+The documentation system will automatically generate a *_Sidebar.md* file when it runs and commit it to the wiki repositories. It uses a PARENT_PATH attribute in an HTML comment at the end of each Wiki Markdown file to determine how to organize the documentation for you. As an example take a look at the [Subutai Agent Wiki](https://github.com/subutai-io/agent/wiki). Some of the pages are under an expandable CLI folder on the sidebar. The CLI command Markdown files in the wiki contain the following at the end of the file:
 
 ```
 <!--
