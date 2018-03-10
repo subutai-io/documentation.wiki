@@ -10,7 +10,7 @@ The shared Google Drive folder named `readthedocs` is the root of the file and d
 
 - Products
   - Peer
-  - Hub
+  - Bazaar
   - Router
 - Projects
 - Community
@@ -39,7 +39,7 @@ The names you use for the documents created under the `readthedocs` folder are u
 
 ### Document Ordering
 
-> **QUESTION**: I'm writing guides for the products under the `Products` directory in Google Drive and the order of the files is important? How can I control the ordering of documents in the Peer, Router, or Hub directories?
+> **QUESTION**: I'm writing guides for the products under the `Products` directory in Google Drive and the order of the files is important? How can I control the ordering of documents in the Peer, Router, or Bazaar directories?
 
 Document ordering in the TOC also affects the RTD `next` and `prev` buttons on the bottom of each page. These are nice features for implementing guides with a specific flow.  
 
