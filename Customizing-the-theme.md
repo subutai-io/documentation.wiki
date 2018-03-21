@@ -1,4 +1,4 @@
-Version (1)
+Version 0.1
 
 This page describes how to add customizations to the theme used on this project.
 
