@@ -1,4 +1,5 @@
 Version (1)
+
 This page describes how to add customizations to the theme used on this project.
 
 This project uses this [ basicstrap](https://github.com/tell-k/sphinxjp.themes.basicstrap) (Bootstrap based) theme as base theme. See documentation of basicstrap [here](https://pythonhosted.org/sphinxjp.themes.basicstrap/) . This theme uses [jinja 2](http://jinja.pocoo.org/docs/2.10/) as a template engine.
