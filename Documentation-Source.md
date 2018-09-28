@@ -1,0 +1,1 @@
+The new version of Subutai documentation will source contents from this wiki.
