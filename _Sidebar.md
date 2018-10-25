@@ -25,5 +25,36 @@
  * [Get Support](https://github.com/subutai-io/documentation/wiki/Get-Support)  
 </details> 
  
-#### [Working with Subutai](https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai)
+#### [Working with Subutai]()
 
+<details>
+ <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai#getting-started-with-subutai"> Getting Started with Subutai </a>
+ </summary>
+</details>
+
+<details>
+ <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/Using-PeerOS"> Using PeerOS </a> 
+ </summary>
+
+ * [The Subutai PeerOS: An Overview]()
+ * [Get to Know the PeerOS Components]() 
+ * [Quick PeerOS Install]()
+ * [Advanced PeerOS Install]()
+ * [Manage Peers]()
+</details>
+
+<details>
+ <summary> Using Bazaar
+ </summary>
+</details>
+
+<details> 
+ <summary> Using the Blockchain Router   
+ </summary>
+</details>
+
+#### [Using the Companion Software]()
+* Using the E2E Plugin
+* [Using the Management Console]()
+* Using the P2P Daemon
+* Using the Control Center
