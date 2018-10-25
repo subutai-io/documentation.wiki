@@ -1,3 +1,0 @@
-Welcome to Subutai Docs.
-
-* [[Install Peer on Debian Server]]
