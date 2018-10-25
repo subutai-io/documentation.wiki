@@ -6,7 +6,7 @@
   >> [Earn GoodWill](https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Open-Source-Project#-earn-goodwill)    
   >> [Join the Community](https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Open-Source-Project#-join-the-community)    
 > ### [About the Subutai Platform](https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Platform)
-  >> [Glossary]()    
+  >> [Glossary](https://github.com/subutai-io/documentation/wiki/Glossary)    
   >> [FAQs]()    
   >> [Get Support]()    
 
