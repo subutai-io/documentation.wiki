@@ -2,22 +2,22 @@
 
 #### [Home](https://github.com/subutai-io/documentation/wiki)  
 
-#### [Introduction](https://github.com/MarilizaC/doc_v2/wiki/Introduction)  
+#### [Introduction](https://github.com/subutai-io/documentation/wiki/Introduction)  
 
 <details>
- <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/Introduction#about-this-subutai-documentation">About this 
+ <summary><a href="https://github.com/subutai-io/documentation/wiki/Introduction#-about-this-subutai-documentation">About this 
  Documentation</a>
  </summary>
 </details>
 
 <details>
- <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Open-Source-Project">About the Subutai Open 
+ <summary><a href="https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Open-Source-Project">About the Subutai Open 
  Source Project</a>
  </summary>  
 </details>
 
 <details>
- <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Platform">About the Subutai Platform</a> 
+ <summary><a href="https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Platform">About the Subutai Platform</a> 
  </summary>    
     
  * [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
