@@ -51,10 +51,10 @@ For more details, see [Helping Spread GoodWill](https://subutai.io/subutai-foss.
 ### <a name="Join-Community"></a> Join the Community  
 Join our social media channels to get updates on the latest release, news, and activities:  
 <p align="left">
+ * <a href="https://slack.subutai.io">Slack</a>
  * <a href="https://twitter.com/Subutai_KHAN"> Twitter</a>
  * <a href="https://www.reddit.com/r/SubutaiKHAN/"> Reddit</a>
  * <a href="https://www.linkedin.com/company/subutai-social-cloud/"> LinkedIn</a>
  * <a href="https://www.facebook.com/SubutaiKHAN/"> Facebook</a> 
  * <a href="https://t.me/SubutaiKHAN">Telegram</a>
- * <a href="https://slack.subutai.io">Slack</a>
 </p>
