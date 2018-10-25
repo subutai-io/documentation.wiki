@@ -73,6 +73,7 @@ To better know our leaders and advisors, click [here](https://optdyn.com/about).
 * _[How to export Karaf Logs from the Subutai Console?](#How-to-export-Karaf-Logs)_    
 
 #### Bazaar
+* _[The info icon beside my peer is telling me about a pending update. How do I perform the update?](#The-info-icon-beside-my-peer)_
 * _[If I want to write an application that runs on Subutai, am I going to need more GoodWill?](#If-I-want-to-write-an-application)_    
 * _[The template is something you can make a container out of when building an environment, correct?](#The-template-is-something)_    
 * _[I got error “Proxy required but not found" when trying to create a new port under Container Port Mapping, to access my environment. What do I do?](#I-got-error-Proxy-required-but-not-found)_   
@@ -109,6 +110,13 @@ From a terminal, you can perform updates for resource hosts, management host, an
 From the Subutai Console, go to System > Advanced > Logs. On the Logs page, click **Export**. 
 
 #### Bazaar
+
+#### _<a name="The-info-icon-beside-my-peer"></a>The info icon beside my peer is telling me about a pending update. How do I perform the update?_
+There are several ways to update a peer: via CLI, the Management Console, or the Control Center. For instructions, see [How do I update a peer?](#How-do-I-update-a-peer)
+
+Once the update has been completed, the info  icon changes color from red or orange to green. When you click the icon, the message “Need to update soon” is no longer displayed.
+
+:bulb: You may also notice the same icon when updates are available for the Management Host and P2P. These components can be updated in the same manner.
 
 #### _<a name="If-I-want-to-write-an-application"></a> If I want to write an application that runs on Subutai, am I going to need more GoodWill?_
 No GoodWill needed in this case. You may write Subutai plugins and applications as much as you want, and then publish them in Bazaar’s Products section. This will enable others to search and use them. In fact, if you want to develop and contribute Blueprints in particular, you might earn GoodWill by publishing them in Bazaar where others can freely use them. To know more about this exciting program, see [Blueprint Hackathon](https://github.com/subutai-blueprints/hackathon/). 
