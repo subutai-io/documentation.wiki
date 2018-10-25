@@ -1,17 +1,29 @@
+<!-- Updated Oct 25, 2018 with new Doc v2 pages -->
 
-[**Authoring Workflows**](https://github.com/subutai-io/readthedocs/wiki/Authoring-Workflows)
+#### [Home](https://github.com/MarilizaC/doc_v2/wiki)  
 
-[**Implementation Details**](https://github.com/subutai-io/readthedocs/wiki/Implementation-Details)
+#### [Introduction](https://github.com/MarilizaC/doc_v2/wiki/Introduction)  
 
-<details><summary><a href=https://github.com/subutai-io/readthedocs/wiki/Proposals><b>Proposals</b></a></summary>
-   
-   [Unified Documentation](https://github.com/subutai-io/readthedocs/wiki/Unified-Documentation)    
+<details>
+ <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/Introduction#about-this-subutai-documentation">About this 
+ Documentation</a>
+ </summary>
 </details>
 
-<details><summary><a href=https://github.com/subutai-io/readthedocs/wiki/Guides><b>Guides</b></a></summary>
-   
-   [Authoring on GitHub Wiki](https://github.com/subutai-io/readthedocs/wiki/Authoring-on-GitHub-Wiki)    
-   [Authoring on Google Docs](https://github.com/subutai-io/readthedocs/wiki/Authoring-on-Google-Docs)    
-   [Using the Vagrant VM](https://github.com/subutai-io/readthedocs/wiki/Using-the-Vagrant-VM)    
+<details>
+ <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Open-Source-Project">About the Subutai Open 
+ Source Project</a>
+ </summary>  
 </details>
+
+<details>
+ <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Platform">About the Subutai Platform</a> 
+ </summary>    
+    
+ * [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
+ * [FAQs](https://github.com/MarilizaC/doc_v2/wiki/FAQs)   
+ * [Get Support](https://github.com/MarilizaC/doc_v2/wiki/Get-Support)  
+</details> 
+ 
+#### [Working with Subutai](https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai)
 
