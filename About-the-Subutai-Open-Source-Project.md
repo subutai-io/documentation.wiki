@@ -6,11 +6,11 @@ In 2013, OptDyn was founded to start the Subutai open source project, which aime
 The Subutai software and Subutai Router hardware are both 100% free and open, both being licensed under the business friendly Apache Software License v2.0.
 
 Find out the various ways of getting involved with the project:
-* [Contribute to the Subutai Cloud](#Contribute-To-Subutai-Cloud)
+* [Contribute to the Subutai Cloud](#Contribute-To-The-Subutai-Cloud)
 * [Earn GoodWill](#Earn-GoodWill)
 * [Join the Community](#Join-Community)
 
-### <a name="Contribute-To-Subutai-Cloud"></a> Contribute to the Subutai Cloud
+### <a name="Contribute-To-The-Subutai-Cloud"></a> Contribute to the Subutai Cloud
 <p align="center"><i> There are many ways to contribute to the Subutai crowd cloud or, <br> shall we say, many ways to join the horde! </i></p> 
 
 **Start using Subutai.** Use Subutai to start renting or sharing your computing resources. With PeerOS, you can create peers and fire them up using Subutai Vagrant boxes. Once up and running, register them with Bazaar where other users and renters can select them according to their requirements.   
