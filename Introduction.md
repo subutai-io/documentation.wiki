@@ -7,7 +7,7 @@
   >> [Join the Community](https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Open-Source-Project#-join-the-community)    
 > ### [About the Subutai Platform](https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Platform)
   >> [Glossary](https://github.com/subutai-io/documentation/wiki/Glossary)    
-  >> [FAQs]()    
+  >> [FAQs](https://github.com/subutai-io/documentation/wiki/FAQs)    
   >> [Get Support]()    
 
 ## <a name="About-this-Subutai-Documentation"></a> About this Subutai Documentation   
