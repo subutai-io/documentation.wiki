@@ -1,18 +1,14 @@
 # Introduction
 
-Get an overview of the Subutai project and platform. 
-
-### [About this Subutai Documentation](#About-this-Subutai-Documentation)
-### [About the Subutai Open Source Project]()
-  > [Contribute to the Subutai Cloud]()    
-  > [Earn GoodWill]()    
-  > [Join the Community]()    
-### [About the Subutai Platform]()
-  > [Glossary]()    
-  > [FAQs]()    
-  > [Get Support]()    
-
-***
+> ### [About this Subutai Documentation](#About-this-Subutai-Documentation)
+> ### [About the Subutai Open Source Project]()
+  >> [Contribute to the Subutai Cloud]()    
+  >> [Earn GoodWill]()    
+  >> [Join the Community]()    
+> ### [About the Subutai Platform]()
+  >> [Glossary]()    
+  >> [FAQs]()    
+  >> [Get Support]()    
 
 ## <a name="About-this-Subutai-Documentation"></a> About this Subutai Documentation   
 <p align="middle"><i>Welcome! This is the end user documentation for Subutai, <br> the world’s first intelligent P2P cloud computing platform.</i></p>
@@ -42,8 +38,8 @@ Here you can find the instructions and guidelines on installing, running, and ma
   </tr>
   </table>
 
-- **[Using the Software Components](https://github.com/MarilizaC/doc_v2/wiki/Using-the-Software-Components)**  
- Aside from the products, learn about the software components that enable easy integration, management, and access to the Subutai platform’s rich features. 
+- **[Using the Companion Software]()**  
+ Aside from the products, learn about the companion software that enable easy integration, management, and access to  Subutai’s features. 
 
     <table> 
      <tr valign="top">
