@@ -28,12 +28,12 @@
 #### [Working with Subutai]()
 
 <details>
- <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai#getting-started-with-subutai"> Getting Started with Subutai </a>
+ <summary>Getting Started with Subutai
  </summary>
 </details>
 
 <details>
- <summary><a href="https://github.com/MarilizaC/doc_v2/wiki/Using-PeerOS"> Using PeerOS </a> 
+ <summary>Using PeerOS
  </summary>
 
  * [The Subutai PeerOS: An Overview]()
@@ -55,6 +55,6 @@
 
 #### [Using the Companion Software]()
 * Using the E2E Plugin
-* [Using the Management Console]()
+* Using the Management Console
 * Using the P2P Daemon
 * Using the Control Center
