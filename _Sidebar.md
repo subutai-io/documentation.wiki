@@ -22,7 +22,7 @@
     
  * [Glossary](https://github.com/subutai-io/documentation/wiki/Glossary)     
  * [FAQs](https://github.com/subutai-io/documentation/wiki/FAQs)   
- * [Get Support](https://github.com/MarilizaC/doc_v2/wiki/Get-Support)  
+ * [Get Support](https://github.com/subutai-io/documentation/wiki/Get-Support)  
 </details> 
  
 #### [Working with Subutai](https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai)
