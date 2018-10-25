@@ -20,7 +20,7 @@
  <summary><a href="https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Platform">About the Subutai Platform</a> 
  </summary>    
     
- * [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
+ * [Glossary](https://github.com/subutai-io/documentation/wiki/Glossary)     
  * [FAQs](https://github.com/subutai-io/documentation/wiki/FAQs)   
  * [Get Support](https://github.com/MarilizaC/doc_v2/wiki/Get-Support)  
 </details> 
