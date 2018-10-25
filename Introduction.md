@@ -8,7 +8,7 @@
 > ### [About the Subutai Platform](https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Platform)
   >> [Glossary](https://github.com/subutai-io/documentation/wiki/Glossary)    
   >> [FAQs](https://github.com/subutai-io/documentation/wiki/FAQs)    
-  >> [Get Support]()    
+  >> [Get Support](https://github.com/subutai-io/documentation/wiki/Get-Support)    
 
 ## <a name="About-this-Subutai-Documentation"></a> About this Subutai Documentation   
 <p align="middle"><i>Welcome! This is the end user documentation for Subutai, <br> the world’s first intelligent P2P cloud computing platform.</i></p>
