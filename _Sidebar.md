@@ -1,6 +1,6 @@
 <!-- Updated Oct 25, 2018 with new Doc v2 pages -->
 
-#### [Home](https://github.com/MarilizaC/doc_v2/wiki)  
+#### [Home](https://github.com/subutai-io/documentation/wiki)  
 
 #### [Introduction](https://github.com/MarilizaC/doc_v2/wiki/Introduction)  
 
