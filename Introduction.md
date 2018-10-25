@@ -39,7 +39,7 @@ Here you can find the instructions and guidelines on installing, running, and ma
   </table>
 
 - **[Using the Companion Software]()**  
- Aside from the products, learn about the companion software that enable easy integration, management, and access to  Subutai’s features. 
+ Aside from the products, learn about the companion software that enable easy integration, management, and access to the Subutai platform’s rich features
 
     <table> 
      <tr valign="top">
