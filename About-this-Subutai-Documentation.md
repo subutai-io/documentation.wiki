@@ -21,7 +21,11 @@ Here you can find the instructions and guidelines on installing, running, and ma
     <td><b>Using the Blockchain Router</b>
      <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_brouter.png"></img></p> 
      Get to know the Blockchain Router, the broadband cloud router and </br> open hardware IoT gateway </br> that serves as a plug-and-play cryptocurrency wallet and mining device
-    </td>  
+    </td> 
+    <td><b>Using Blueprints</b>
+     <p><br><img src="">insert BP logo here</img></p> 
+     Learn to use Subutai Blueprints, the enhanced templates that enable quick deployment of applications within cloud environments.
+    </td>   
   </tr>
   </table>
 
