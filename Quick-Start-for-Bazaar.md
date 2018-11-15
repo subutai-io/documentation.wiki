@@ -7,7 +7,7 @@ Ready to join and experience the Bazaar? Follow the steps below to register and 
 1. To access Subutai Bazaar, go to https://bazaar.subutai.io.
 2. Enter your email address on the Sign up tab.   
    You will receive an email with the confirmation link.
-3. Confirm your registration by clicking the email link.
+3. Confirm your registration by clicking the email link.   
    This redirects you to the short registration form. 
 4. On the Sign up form, enter your username, full name, and password, and then click **Save**.
 
