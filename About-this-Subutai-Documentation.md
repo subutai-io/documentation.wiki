@@ -12,15 +12,15 @@ Here you can find the instructions and guidelines on installing, running, and ma
   <tr align="center" valign="top">
     <td><a href="https://github.com/MarilizaC/doc_v2/wiki/Using-PeerOS"><b>Using PeerOS</b></a> 
      <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_peerOS.png"></img> </p>
-     Open source, container-based peer-to-peer (P2P) cloud and Internet of Things (IoT) software
+     Find out more about PeerOS, the open source, container-based peer-to-peer (P2P) cloud and Internet of Things (IoT) software
     </td>
     <td><b>Using Bazaar</b>
      <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_bazaar.png"></img></p> 
-     Global marketplace to buy/sell/exchange/barter computing resources and applications online
+     Learn about the features of Bazaar, the global marketplace to buy/sell/exchange/barter computing resources and applications online
     </td>
     <td><b>Using the Blockchain Router</b>
      <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_brouter.png"></img></p> 
-     Broadband cloud router and </br> open hardware IoT gateway </br> that serves as a plug-and-play cryptocurrency wallet and mining device
+     Get to know the Blockchain Router, the broadband cloud router and </br> open hardware IoT gateway </br> that serves as a plug-and-play cryptocurrency wallet and mining device
     </td>  
   </tr>
   </table>
