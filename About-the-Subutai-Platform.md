@@ -20,3 +20,4 @@ The following topics contain quick facts and details to give you an idea of what
 * **Glossary**
 * **FAQs**
 * **Get Support**
+* **Use Cases**
