@@ -54,7 +54,7 @@
 </details>
 
 #### [Using the Companion Software]()
-* Using the E2E Plugin
+* [Using the E2E Plugin](https://github.com/subutai-io/documentation/wiki/Using-the-E2E-Plugin)
 * Using the Management Console
 * Using the P2P Daemon
 * Using the Control Center
