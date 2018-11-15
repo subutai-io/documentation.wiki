@@ -3,6 +3,6 @@
 
 <h3><a href="https://github.com/subutai-io/documentation/wiki/Introduction">Introduction</a>
 <h3><a href="">Working with Subutai</a> 
-<h3><a href="">Using the Software Components</a>
+<h3><a href="">Using the Companion Software</a>
 
 </div>
