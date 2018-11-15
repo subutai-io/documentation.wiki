@@ -1,4 +1,5 @@
 # Introduction
+<p align="middle"><i>Welcome! This is the end user documentation for Subutai, <br> the world’s first intelligent P2P cloud computing platform.</i></p>
 
 > ### [About this Subutai Documentation](#About-this-Subutai-Documentation)
 > ### [About the Subutai Open Source Project](https://github.com/subutai-io/documentation/wiki/About-the-Subutai-Open-Source-Project)
@@ -9,3 +10,4 @@
   >> [Glossary](https://github.com/subutai-io/documentation/wiki/Glossary)    
   >> [FAQs](https://github.com/subutai-io/documentation/wiki/FAQs)    
   >> [Get Support](https://github.com/subutai-io/documentation/wiki/Get-Support)    
+
