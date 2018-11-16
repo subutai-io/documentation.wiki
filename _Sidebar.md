@@ -68,4 +68,5 @@
 * [Configure and Manage Peers](https://github.com/subutai-io/documentation/wiki/Configure-and-Manage-Peers)
 * [Access and Manage Environments](https://github.com/subutai-io/documentation/wiki/Access-and-Manage-Environments)
 * [Control P2P Daemon](https://github.com/subutai-io/documentation/wiki/Control-P2P-Daemon)
+* [Configure Control Center Settings](https://github.com/subutai-io/documentation/wiki/Configure-Control-Center-Settings)
 </details>
