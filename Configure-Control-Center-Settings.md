@@ -21,7 +21,7 @@ On the Settings screen, you can configure Control Center settings and preference
 * Log settings
   * Log level - Select the level of logs that is written and displayed: 0-Debug, 1-Info, 2-Warning, 3-Critical, 4-Fatal, 5-Disabled. For example, selecting level 2 means that logs of lower levels are not considered anymore. 
 
-   :bulb: Subutai recommends that you choose level 0-Debug because these logs are very useful for bug fixing.  
+    :bulb: Subutai recommends that you choose level 0-Debug because these logs are very useful for bug fixing.  
 
   * Logs storage - Specify the full path to the folder where log files are saved. Click the ellipsis button to browse and select the folder.
 * SSH key settings
