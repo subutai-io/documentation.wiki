@@ -20,7 +20,9 @@ On the Settings screen, you can configure Control Center settings and preference
   * Notification level - Select the type of notification: Info, Error, Warning, Critical error.
 * Log settings
   * Log level - Select the level of logs that is written and displayed: 0-Debug, 1-Info, 2-Warning, 3-Critical, 4-Fatal, 5-Disabled. For example, selecting level 2 means that logs of lower levels are not considered anymore. 
+
    :bulb: Subutai recommends that you choose level 0-Debug because these logs are very useful for bug fixing.  
+
   * Logs storage - Specify the full path to the folder where log files are saved. Click the ellipsis button to browse and select the folder.
 * SSH key settings
   * SSH keys storage - Specify the full path to the folder where generated SSH key pairs are stored. Click the ellipsis button to browse and select the folder.
@@ -36,7 +38,9 @@ On the Settings screen, you can configure Control Center settings and preference
 The default settings for the resource host are assigned during peer creation. You can change them as needed. 
 * Default RH - View or enter the IP address of the resource host that you want to assign as default. 
 * Available RHs - Displays the list of available resource hosts that you can assign as default. 
+
   ✔️ Click Search RHs to look for resource hosts in your local network. This refreshes and updates the Available RHs list. 
+
 * RH port - View or enter the port number of the default resource host. 
 * RH user/password - View or enter the username and password for the resource host. These credentials are used when you want to access the peer through the Control Center or the Subutai Console. For more information, see Configure and Manage Peers. 
 
