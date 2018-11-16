@@ -10,10 +10,12 @@ To deploy SSH keys to environments:
 
 1. From the menu, go to SSH-keys management. 
 2. On the SSH Key Manager screen, select the key that you want to deploy from the Existing Keys list.   
+
   💡 Click **Generate New Key Pair** to add a key if you don’t have any or want to have one for specific purposes. 
 3. From the Healthy Environments list, check the box for the environment where you want the key to be deployed.
 
 4. Click **Deploy Key**.   
+
   💡 Keys that you deploy to an environment are also listed on the Environments page in Bazaar, under the SSH Keys tab.
 
 #### How to establish container connection
@@ -23,10 +25,11 @@ To access and manage containers within an environment:
 
 1. From the menu, go to Environments, and then click the name of the environment associated with the container. 
 2. On the Environment screen, you will see the list of containers. Take note of the environment’s status displayed beside its name and the container’s status as well. To access them, the environment should be “Healthy” and the container should be “Ready”.  
-3. Check the box for the container, and then click the button that corresponds to the task that you want to perform:   
+3. Check the box for the container, and then click the button that corresponds to the task that you want to perform: 
+  
   💡 If you have multiple containers and you want to access them all, check the Select All box. 
-  * **SSH** - Access the container via a CLI to perform updates or maintenance tasks.
-  * **Remote Desktop** - For desktop environments, access the container via a remote desktop.
+   * **SSH** - Access the container via a CLI to perform updates or maintenance tasks.
+   * **Remote Desktop** - For desktop environments, access the container via a remote desktop.
 
 #### How to transfer files to or from containers
 
