@@ -37,7 +37,7 @@ the Control Center >></a>
 Control Center >> </a>
   </td>
   <td>
-  <a href="https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install"> Install the Software Components </a>
+  <a href="https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install"> Install the <br> Software Components </a>
   </td>
  </tr>
 </table>
