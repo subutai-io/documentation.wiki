@@ -11,12 +11,13 @@ To deploy SSH keys to environments:
 1. From the menu, go to SSH-keys management. 
 2. On the SSH Key Manager screen, select the key that you want to deploy from the Existing Keys list.   
 
-  💡 Click **Generate New Key Pair** to add a key if you don’t have any or want to have one for specific purposes. 
+   💡 Click **Generate New Key Pair** to add a key if you don’t have any or want to have one for specific purposes. 
+
 3. From the Healthy Environments list, check the box for the environment where you want the key to be deployed.
 
 4. Click **Deploy Key**.   
 
-  💡 Keys that you deploy to an environment are also listed on the Environments page in Bazaar, under the SSH Keys tab.
+   💡 Keys that you deploy to an environment are also listed on the Environments page in Bazaar, under the SSH Keys tab.
 
 #### How to establish container connection
 After deploying an SSH key to your environment, you can now access the container to perform your tasks. If you are using remote desktop, be sure that you also have installed and set up the X2Go client. For instructions, see Install or Update Software Components.
@@ -39,6 +40,7 @@ After deploying an SSH key to your environment, you can transfer files from your
    As you click on folders, the path field is updated.
 
 2. Double-click the files to select and add them to the Source file table located below the directories. 
+  
    ✔️ To remove files from the table, click to select the file, and then click Clear files.
 
 3. To transfer files, do either of the following:
@@ -46,7 +48,9 @@ After deploying an SSH key to your environment, you can transfer files from your
    **Single file transfers**   
    Use the controls for the Local or Remote directory to perform the following:
    * **Upload** - Click  to start uploading files from the local to the remote folder..
+  
    ✔️ Before initiating a transfer, you can check the More info box to display the SSH and remote machine parameters.
+  
    * **Download** - Click  to start downloading files from the remote to the local folder.
    Check the progress in the Operation Status column.
  
