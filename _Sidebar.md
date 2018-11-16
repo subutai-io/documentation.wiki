@@ -57,4 +57,9 @@
 * [Using the E2E Plugin](https://github.com/subutai-io/documentation/wiki/Using-the-E2E-Plugin)
 * Using the Management Console
 * Using the P2P Daemon
-* Using the Control Center
+* [Using the Control Center](https://github.com/subutai-io/documentation/wiki/Using-the-Control-Center)
+
+<details>
+ <summary><a href="https://github.com/subutai-io/documentation/wiki/Getting-Started-with-Subutai">Getting Started with Subutai</a>
+ </summary>
+</details>
