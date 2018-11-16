@@ -29,13 +29,13 @@ Start by downloading the Control Center and learning about its features and user
 <table>
  <tr rowspan="2" align="center"> 
   <td> 
-  <a href="https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install"> Download & Access
-the Control Center </a> <br>
+  <a href="https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install"> Download & Access <br>
+the Control Center </a>
   :arrow_forward:
   </td>
   <td> 
-  <a href="https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install"> Get to Know the 
-Control Center </a> <br>
+  <a href="https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install"> Get to Know <br> the
+Control Center </a>
   :arrow_forward:
   </td>
   <td>
