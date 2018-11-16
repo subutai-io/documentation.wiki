@@ -3,7 +3,7 @@
 This section provides information about the Control Center and how to use its features. It contains a reference guide that describes the features, as well as several topics with procedures and guidelines for using them.
 
 * **[The Subutai Control Center: An Overview](#The-Subutai-Control-Center-An-Overview)**
-* **[Get to Know the Control Center](https://github.com/MarilizaC/doc_v2/wiki/Get-to-Know-the-PeerOS-Components)**
+* **[Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center)**
 
 ***
 
