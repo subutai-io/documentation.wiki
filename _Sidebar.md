@@ -64,4 +64,6 @@
 * [Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center")
 * [Download and Access the Control Center](https://github.com/subutai-io/documentation/wiki/Download-and-Access-the-Control-Center)
 * [Install or Update Software Components](https://github.com/subutai-io/documentation/wiki/Install-or-Update-Software-Components)
+* [Create a Peer from the Control Center](https://github.com/subutai-io/documentation/wiki/Create-a-Peer-from-the-Control-Center)
+* []()
 </details>
