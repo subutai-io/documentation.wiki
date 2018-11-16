@@ -10,7 +10,7 @@ Click here to download the latest version of the Control Center for your specifi
 
 To install:
 * For Windows and Mac users, follow and complete the steps in the setup wizard.
-* For Linux users, run: 
+* For Linux users, run:    
   `apt install /path/to/subutai-control-center.deb`   
   ✔️ You may use your preferred install method such as aptitude or gdebi, depending on your system setup.
 
