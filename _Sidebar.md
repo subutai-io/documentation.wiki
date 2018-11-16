@@ -60,6 +60,9 @@
 * [Using the Control Center](https://github.com/subutai-io/documentation/wiki/Using-the-Control-Center)
 
 <details>
- <summary><a href="https://github.com/subutai-io/documentation/wiki/Getting-Started-with-Subutai">Getting Started with Subutai</a>
+ <summary><a href="https://github.com/subutai-io/documentation/wiki/Using-the-Control-Center">Using the Control Center</a>
  </summary>
+
+* [Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center")
+* [Download and Access the Control Center]()
 </details>
