@@ -26,7 +26,7 @@ At the bottom of the screen are options to change the peer state from running to
 * **Register peer with Bazaar**   
   To make peers available to users of Bazaar, click Register peer to Bazaar. Verify that the peer is set up and running before submitting your registration.
 
-  :bulb: The **Register** button is renamed to Unregistered once your peer has been successfully registered with Bazaar. Another way to unregister is through the Delete option on the Peers page in Bazaar. 
+  :bulb: The **Register** button is renamed to **Unregister** once your peer has been successfully registered with Bazaar. Another way to unregister is through the Delete option on the Peers page in Bazaar. 
 
   On the Register Peer form, enter the following details: Console username and password; name of the peer that you want to register; and, scope of peer use or exposure.
 
