@@ -1,3 +1,5 @@
+## Use the Bazaar Account Tools
+
 This section describes tools that you can access from the Account menu:
 
 https://docs.subutai.io/Products/Bazaar/02_User_Profile_Account_Settings.html
