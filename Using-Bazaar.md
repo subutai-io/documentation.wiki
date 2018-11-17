@@ -44,7 +44,7 @@ For peer owners, operators, or administrators:
   <td> <a href="https://github.com/subutai-io/documentation/wiki/Quick-Start-for-Bazaar"> Create a Subutai <br> Bazaar Account </a> 
   </td>
   <td>➭</td>
-  <td> Install <br> E2E Plugin
+  <td> <a href="https://github.com/subutai-io/documentation/wiki/Using-the-E2E-Plugin#how-to-install-the-e2e-plugin">Install <br> E2E Plugin </a>
   </td>
   <td>➭</td>
   <td> View Your <br> Registered Peers
