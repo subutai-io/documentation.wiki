@@ -8,10 +8,10 @@ Gain access to peers in the Subutai Bazaar and Console applications. Click the a
   * **Open Subutai Console** - You can also launch the Console for advanced management of a peer, its environments, and containers. 
 
 * **Update SSH settings**   
-In the SSH Info section, click the Modify SSH info box to update the host and SSH ports, as well as the username and password credentials. Uncheck the box, once done, to save the new settings. Check if the settings work by clicking SSH into peer.
+In the SSH Info section, click the Modify SSH info box to update the host and SSH ports, as well as the username and password credentials. Uncheck the box, once done, to save the new settings. Check if the settings work by clicking **SSH into peer**.
 
 * **Update peer settings**   
-In the Peer Info section, check the Modify peer info box, and then adjust or change the settings for the bridge interface, disk space, RAM, and CPU. Uncheck the box, once done, to save the new settings.  Click Reload peer to apply the changes.
+In the Peer Info section, check the Modify peer info box, and then adjust or change the settings for the bridge interface, disk space, RAM, and CPU. Uncheck the box, once done, to save the new settings.  Click **Reload peer** to apply the changes.
 
   💡 You can only add more disk space to the peer. The current Max disk GB setting of a peer cannot be decreased.
 
@@ -32,4 +32,4 @@ At the bottom of the screen are options to change the peer state from running to
 
   After registering your peers, they are added to the Peer list in Bazaar where other users can select them to set up environments. Peers that are set to Private scope are not displayed in the list.
 
-For more details about the Peers page, refer to the Peers section of [Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center).
+For more details about the My Peers page, refer to the Peers section of [Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center).
