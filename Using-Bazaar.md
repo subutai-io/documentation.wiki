@@ -30,7 +30,7 @@ For peer users:
   <td> <a href="https://github.com/subutai-io/documentation/wiki/Quick-Start-for-Bazaar"> Create a Subutai <br> Bazaar Account </a>
   </td>
   <td>➭</td>
-  <td> Select Peers
+  <td> <a href="https://github.com/subutai-io/documentation/wiki/Select-Peers"> Select Peers </a>
   </td> 
   <td>➭</td>
   <td> Use Blueprints or <br> Create Environments
