@@ -32,4 +32,4 @@ At the bottom of the screen are options to change the peer state from running to
 
   After registering your peers, they are added to the Peer list in Bazaar where other users can select them to set up environments. Peers that are set to Private scope are not displayed in the list.
 
-For more details about the Peers page, refer to the Peers section under [Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center).
+For more details about the Peers page, refer to the Peers section of [Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center).
