@@ -50,6 +50,7 @@
 * [Get to Know Subutai Bazaar](https://github.com/subutai-io/documentation/wiki/Get-to-Know-Subutai-Bazaar)
 * [Quick Start for Subutai Bazaar](https://github.com/subutai-io/documentation/wiki/Quick-Start-for-Bazaar)
 * [Use the Bazaar Tools](https://github.com/subutai-io/documentation/wiki/Use-the-Bazaar-Tools)
+* [Use the Bazaar Account Tools](https://github.com/subutai-io/documentation/wiki/Use-the-Bazaar-Account-Tools)
 </details>
 
 <details> 
