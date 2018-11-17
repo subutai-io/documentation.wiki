@@ -4,6 +4,13 @@ This section provides information about the Control Center and how to use its fe
 
 * **[The Subutai Control Center: An Overview](#The-Subutai-Control-Center-An-Overview)**
 * **[Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center)**
+* **[Download and Access the Control Center](https://github.com/subutai-io/documentation/wiki/Download-and-Access-the-Control-Center)
+* **[Install or Update Software Components](https://github.com/subutai-io/documentation/wiki/Install-or-Update-Software-Components)
+* **[Create a Peer from the Control Center](https://github.com/subutai-io/documentation/wiki/Create-a-Peer-from-the-Control-Center)
+* **[Configure and Manage Peers](https://github.com/subutai-io/documentation/wiki/Configure-and-Manage-Peers)
+* **[Access and Manage Environments](https://github.com/subutai-io/documentation/wiki/Access-and-Manage-Environments)
+* **[Control P2P Daemon](https://github.com/subutai-io/documentation/wiki/Control-P2P-Daemon)
+* **[Configure Control Center Settings](https://github.com/subutai-io/documentation/wiki/Configure-Control-Center-Settings)
 
 ***
 
