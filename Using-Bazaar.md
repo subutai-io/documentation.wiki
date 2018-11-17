@@ -3,7 +3,8 @@
 In this section, peer owners and users can find out how to create a Subutai Bazaar account and use its features.
 
 * **[The Subutai Bazaar: An Overview](#Subutai-Bazaar-Overview)**
-* **[Quick Start for Subutai Bazaar]()**
+* **[Get to Know Subutai Bazaar](https://github.com/subutai-io/documentation/wiki/Get-to-Know-Subutai-Bazaar)**
+* **[Quick Start for Subutai Bazaar](https://github.com/subutai-io/documentation/wiki/Quick-Start-for-Bazaar)**
 
 ***
 
@@ -21,5 +22,33 @@ This global marketplace enables users to sell, rent, or trade compute resources 
 * Setup and management of organizations for collaboration on projects and resource sharing among members
 * Subutai Control Center and E2E plugin integration
 
+#### Get started
+For peer users:
+<table>
+ <tr rowspan="2" align="center"> 
+  <td> Create a Subutai <br> Bazaar Account 
+  </td>
+  <td>➭</td>
+  <td> Select Peers
+  </td> 
+  <td>➭</td>
+  <td> Use Blueprints or <br> Create Environments
+  </td> 
+ </tr>
+</table>
+
+For peer owners, operators, or administrators:
+<table>
+ <tr rowspan="2" align="center">
+  <td> Create a Subutai <br> Bazaar Account
+  </td>
+  <td>➭</td>
+  <td> Install <br> E2E Plugin
+  </td>
+  <td>➭</td>
+  <td> View Your <br> Registered Peers
+  </td>
+ </tr>
+</table>
 
 
