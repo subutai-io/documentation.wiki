@@ -24,7 +24,7 @@ This section provides information about the Control Center and how to use its fe
 * Cross-platform support: Windows, Mac, and Linux (Debian based distributions)
 
 #### Get started
-Start by downloading the Control Center and learning about its features and user interface.
+Start by downloading the Control Center and learning about its features and user interface. Then, you can install the software components to complete your setup and use the features.
 
 <table>
  <tr rowspan="2" align="center"> 
