@@ -61,6 +61,7 @@
  <summary><a href="https://github.com/subutai-io/documentation/wiki/Using-the-Control-Center">Using the Control Center</a>
  </summary>
 
+* [The Subutai Control Center: An Overview](https://github.com/subutai-io/documentation/wiki/Using-the-Control-Center#--the-subutai-control-center-an-overview)
 * [Get to Know the Control Center](https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center)
 * [Download and Access the Control Center](https://github.com/subutai-io/documentation/wiki/Download-and-Access-the-Control-Center)
 * [Install or Update Software Components](https://github.com/subutai-io/documentation/wiki/Install-or-Update-Software-Components)
