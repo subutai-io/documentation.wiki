@@ -5,8 +5,7 @@
 #### [Introduction](https://github.com/subutai-io/documentation/wiki/Introduction)  
 
 <details>
- <summary><a href="https://github.com/subutai-io/documentation/wiki/Introduction#-about-this-subutai-documentation">About this 
- Documentation</a>
+ <summary><a href="https://github.com/subutai-io/documentation/wiki/Introduction#-about-this-subutai-documentation">About this Documentation</a>
  </summary>
 </details>
 
@@ -44,8 +43,13 @@
 </details>
 
 <details>
- <summary> Using Bazaar
+ <summary><a href="https://github.com/subutai-io/documentation/wiki/Using-Bazaar"> Using Bazaar </a>
  </summary>
+
+* [The Subutai Bazaar: An Overview](https://github.com/subutai-io/documentation/wiki/Using-Bazaar#--subutai-bazaar-an-overview)
+* [Get to Know Subutai Bazaar](https://github.com/subutai-io/documentation/wiki/Get-to-Know-Subutai-Bazaar)
+* [Quick Start for Subutai Bazaar](https://github.com/subutai-io/documentation/wiki/Quick-Start-for-Bazaar)
+* [Use the Bazaar Tools](https://github.com/subutai-io/documentation/wiki/Use-the-Bazaar-Tools)
 </details>
 
 <details> 
