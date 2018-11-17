@@ -29,6 +29,8 @@ To install blueprints or products:
 
    Remember that it takes a while to complete an installation, especially for big applications. 
 
+#### Take a look at our featured blueprints
+
 The following blogs provide more information about our featured blueprints:
 
 * [Welcome Blockchain-in-a-Box, the latest addition to the Subutai family of blueprints!](https://subutai.blog/2018/03/13/welcome-blockchain-in-a-box-the-latest-addition-to-the-subutai-family-of-blueprints/)
