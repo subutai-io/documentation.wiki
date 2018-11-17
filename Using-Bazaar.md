@@ -26,7 +26,7 @@ This global marketplace enables users to sell, rent, or trade compute resources 
 For peer users:
 <table>
  <tr rowspan="2" align="center"> 
-  <td> Create a Subutai <br> Bazaar Account 
+  <td> <a href="https://github.com/subutai-io/documentation/wiki/Quick-Start-for-Bazaar"> Create a Subutai <br> Bazaar Account </a>
   </td>
   <td>➭</td>
   <td> Select Peers
@@ -40,7 +40,7 @@ For peer users:
 For peer owners, operators, or administrators:
 <table>
  <tr rowspan="2" align="center">
-  <td> Create a Subutai <br> Bazaar Account
+  <td> <a href="https://github.com/subutai-io/documentation/wiki/Quick-Start-for-Bazaar"> Create a Subutai <br> Bazaar Account </a> 
   </td>
   <td>➭</td>
   <td> Install <br> E2E Plugin
