@@ -36,15 +36,17 @@ Start by downloading the Control Center and learning about its features and user
 <table>
  <tr rowspan="2" align="center"> 
   <td> 
-  <a href="https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install"> Download & Access <br>
+  <a href="https://github.com/subutai-io/documentation/wiki/Download-and-Access-the-Control-Center"> Download & Access <br>
 the Control Center </a>
   </td>
+  <td>➭</td>
   <td> 
-  <a href="https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install"> Get to Know <br> the
+  <a href="https://github.com/subutai-io/documentation/wiki/Get-to-Know-the-Control-Center"> Get to Know <br> the
 Control Center </a>
   </td>
+  <td>➭</td>
   <td>
-  <a href="https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install"> Install the <br> Software Components </a>
+  <a href="https://github.com/subutai-io/documentation/wiki/Install-or-Update-Software-Components"> Install the <br> Software Components </a>
   </td>
  </tr>
 </table>
