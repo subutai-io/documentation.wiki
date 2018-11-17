@@ -33,7 +33,7 @@ For peer users:
   <td> <a href="https://github.com/subutai-io/documentation/wiki/Select-Peers"> Select Peers </a>
   </td> 
   <td>➭</td>
-  <td> Use <a href="https://github.com/subutai-io/documentation/wiki/Use-Products-or-Blueprints">Blueprints</a> or <br> Create Environments
+  <td> <a href="https://github.com/subutai-io/documentation/wiki/Use-Products-or-Blueprints"> Use Blueprints</a> or <br> Create Environments
   </td> 
  </tr>
 </table>
