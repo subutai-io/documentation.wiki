@@ -21,7 +21,7 @@ To install blueprints or products:
 
 3. Fill out the form on each tab. 
 
-   :bulb: Form details and tabs vary depending on the requirements to install and configure an application. 
+   💡 Form details and tabs vary depending on the requirements to install and configure an application. 
 
 4. After filling out all required fields, click **Start** or **Next** to proceed to succeeding tabs.
 
